@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Ayarlar kaydedilemedi"
+  },
+  "optionAiSection": {
+    "message": "AI Çeviri"
   }
 }

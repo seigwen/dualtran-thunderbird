@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Kunne ikke gemme indstillingerne"
+  },
+  "optionAiSection": {
+    "message": "AI-oversættelse"
   }
 }

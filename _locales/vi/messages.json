@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Không thể lưu cài đặt"
+  },
+  "optionAiSection": {
+    "message": "Dịch bằng AI"
   }
 }

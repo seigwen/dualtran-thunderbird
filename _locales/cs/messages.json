@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Nastavení se nepodařilo uložit"
+  },
+  "optionAiSection": {
+    "message": "AI překlad"
   }
 }

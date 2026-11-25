@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "설정을 저장할 수 없습니다"
+  },
+  "optionAiSection": {
+    "message": "AI 번역"
   }
 }

@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Nu s-au putut salva setările"
+  },
+  "optionAiSection": {
+    "message": "Traducere AI"
   }
 }

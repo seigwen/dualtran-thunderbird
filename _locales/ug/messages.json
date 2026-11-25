@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "تەڭشەكلەرنى ساقلاش مۇمكىن بولمىدى"
+  },
+  "optionAiSection": {
+    "message": "AI تەرجىمە"
   }
 }

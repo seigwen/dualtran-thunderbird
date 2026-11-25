@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Could not save the settings"
+  },
+  "optionAiSection": {
+    "message": "AI Translation"
   }
 }

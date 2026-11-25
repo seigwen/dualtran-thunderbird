@@ -24,6 +24,7 @@
     button { margin-top: 12px; padding: 6px 16px; }
     .muted { color: #666; font-size: 12px; }
     input[type="color"] { width: 64px; height: 28px; padding: 0 2px; }
+    #ai-fields { margin-top: 26px; }
     #appearance label { margin-top: 8px; }
   </style>
 </head>
@@ -38,6 +39,7 @@
        unused fallback. The AI fields are always shown because the AI button is
        always one click away. -->
   <fieldset id="ai-fields">
+    <legend data-i18n="optionAiSection">AI Translation</legend>
     <label data-i18n="optionProvider" for="provider">Provider</label>
     <select id="provider"></select>
     <label data-i18n="optionApiKey" for="apiKey">API key</label>

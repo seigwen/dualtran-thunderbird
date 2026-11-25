@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Nastavitev ni bilo mogoče shraniti"
+  },
+  "optionAiSection": {
+    "message": "Prevajanje z AI"
   }
 }

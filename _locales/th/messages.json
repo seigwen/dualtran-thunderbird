@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "ไม่สามารถบันทึกการตั้งค่าได้"
+  },
+  "optionAiSection": {
+    "message": "การแปลด้วย AI"
   }
 }

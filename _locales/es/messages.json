@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "No se pudo guardar la configuración"
+  },
+  "optionAiSection": {
+    "message": "Traducción con IA"
   }
 }

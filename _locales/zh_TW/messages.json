@@ -125,5 +125,8 @@
   },
   "optionSaveFailed": {
     "message": "設定儲存失敗"
+  },
+  "optionAiSection": {
+    "message": "AI 翻譯設定"
   }
 }

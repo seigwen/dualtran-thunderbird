@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Nije moguće spremiti postavke"
+  },
+  "optionAiSection": {
+    "message": "AI prijevod"
   }
 }

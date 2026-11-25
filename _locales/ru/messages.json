@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Не удалось сохранить настройки"
+  },
+  "optionAiSection": {
+    "message": "Перевод с помощью ИИ"
   }
 }

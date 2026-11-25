@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "No s'ha pogut desar la configuració"
+  },
+  "optionAiSection": {
+    "message": "Traducció amb IA"
   }
 }

@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "ذخیره تنظیمات ممکن نشد"
+  },
+  "optionAiSection": {
+    "message": "ترجمه هوش مصنوعی"
   }
 }

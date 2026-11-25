@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Gat ekki vistað stillingarnar"
+  },
+  "optionAiSection": {
+    "message": "AI þýðing"
   }
 }

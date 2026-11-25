@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Не вдалося зберегти налаштування"
+  },
+  "optionAiSection": {
+    "message": "AI-переклад"
   }
 }

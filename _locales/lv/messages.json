@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Nevarēja saglabāt iestatījumus"
+  },
+  "optionAiSection": {
+    "message": "AI tulkošana"
   }
 }

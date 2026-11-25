@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Kon de instellingen niet opslaan"
+  },
+  "optionAiSection": {
+    "message": "AI-vertaling"
   }
 }

@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "設定を保存できませんでした"
+  },
+  "optionAiSection": {
+    "message": "AI翻訳"
   }
 }
