@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "सेटिंग्स सहेजी नहीं जा सकीं"
+  },
+  "optionAiSection": {
+    "message": "AI अनुवाद"
   }
 }

@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Није могуће сачувати подешавања"
+  },
+  "optionAiSection": {
+    "message": "AI prevođenje"
   }
 }

@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Δεν ήταν δυνατή η αποθήκευση των ρυθμίσεων"
+  },
+  "optionAiSection": {
+    "message": "Μετάφραση AI"
   }
 }

@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Die Einstellungen konnten nicht gespeichert werden"
+  },
+  "optionAiSection": {
+    "message": "KI-Übersetzung"
   }
 }

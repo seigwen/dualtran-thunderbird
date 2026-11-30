@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Impossible d’enregistrer les paramètres"
+  },
+  "optionAiSection": {
+    "message": "Traduction IA"
   }
 }

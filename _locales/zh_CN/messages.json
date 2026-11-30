@@ -128,5 +128,8 @@
   },
   "optionSaveFailed": {
     "message": "设置保存失败"
+  },
+  "optionAiSection": {
+    "message": "AI 翻译设置"
   }
 }

@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Asetusten tallentaminen epäonnistui"
+  },
+  "optionAiSection": {
+    "message": "AI-käännös"
   }
 }

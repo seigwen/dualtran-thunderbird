@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "לא ניתן היה לשמור את ההגדרות"
+  },
+  "optionAiSection": {
+    "message": "תרגום AI"
   }
 }

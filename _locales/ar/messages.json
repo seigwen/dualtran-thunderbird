@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "تعذر حفظ الإعدادات"
+  },
+  "optionAiSection": {
+    "message": "ترجمة بالذكاء الاصطناعي"
   }
 }

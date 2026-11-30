@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Nem sikerült menteni a beállításokat"
+  },
+  "optionAiSection": {
+    "message": "AI fordítás"
   }
 }

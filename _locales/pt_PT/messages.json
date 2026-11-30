@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Não foi possível guardar as definições"
+  },
+  "optionAiSection": {
+    "message": "Tradução com IA"
   }
 }

@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Nie udało się zapisać ustawień"
+  },
+  "optionAiSection": {
+    "message": "Tłumaczenie AI"
   }
 }

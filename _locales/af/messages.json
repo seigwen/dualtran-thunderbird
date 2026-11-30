@@ -129,5 +129,8 @@
   },
   "optionSaveFailed": {
     "message": "Kon nie die instellings stoor nie"
+  },
+  "optionAiSection": {
+    "message": "KI-vertaling"
   }
 }
