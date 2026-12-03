@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "Piekļuve AI pakalpojumu sniedzējam netika piešķirta. Izvēlieties pakalpojumu sniedzēju vēlreiz un atļaujiet piekļuvi.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "Atļaut tīkla piekļuvi"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran ir nepieciešama jūsu atļauja, lai savienotos ar izvēlēto AI pakalpojumu sniedzēju."
   }
 }

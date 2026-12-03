@@ -137,5 +137,11 @@
   },
   "errorHostPermission": {
     "message": "未获得访问 AI 服务商主机的权限。请重新选择一次服务商并允许访问。"
+  },
+  "optionGrantHostAccess": {
+    "message": "授予网络访问权限"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran 需要你的授权才能连接所选的 AI 服务商。"
   }
 }

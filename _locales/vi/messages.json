@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "Quyền truy cập vào nhà cung cấp AI chưa được cấp. Hãy chọn lại nhà cung cấp và cho phép truy cập.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "Cho phép truy cập mạng"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran cần quyền của bạn để kết nối với nhà cung cấp AI bạn đã chọn."
   }
 }

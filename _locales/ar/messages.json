@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "لم يتم منح الوصول إلى مزود الذكاء الاصطناعي. اختر المزود مرة أخرى واسمح بالوصول.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "منح حق الوصول إلى الشبكة"
+  },
+  "optionHostAccessHint": {
+    "message": "يحتاج DualTran إلى إذنك للوصول إلى مزوّد الذكاء الاصطناعي الذي اخترته."
   }
 }

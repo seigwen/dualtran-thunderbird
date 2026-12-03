@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "Toegang tot die KI-verskaffer is nie toegestaan nie. Kies weer die verskaffer en staan toegang toe.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "Gee netwerktoegang"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran het jou toestemming nodig om by die KI-verskaffer van jou keuse uit te kom."
   }
 }

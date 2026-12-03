@@ -1,0 +1,144 @@
+{
+  "extName": {
+    "message": "DualTran - Prevođenje e-pošte"
+  },
+  "extDescription": {
+    "message": "Dvojezično prevođenje e-pošte (original i prevod, jedan pored drugog). Google mehanizam je podrazumevano besplatan; koristite sopstveni AI model (BYOK)."
+  },
+  "btnTranslate": {
+    "message": "Превести"
+  },
+  "btnShowOriginal": {
+    "message": "Prikaži samo original"
+  },
+  "btnComposeTranslate": {
+    "message": "Prevedi ovu e-poštu"
+  },
+  "btnTranslating": {
+    "message": "Prevođenje..."
+  },
+  "optionsTitle": {
+    "message": "DualTran opcije"
+  },
+  "optionTargetLang": {
+    "message": "Prevedi na"
+  },
+  "optionEngine": {
+    "message": "Mehanizam"
+  },
+  "optionEngineGoogle": {
+    "message": "Google (besplatno, nalog nije potreban)"
+  },
+  "optionEngineAi": {
+    "message": "Sopstveni AI model (BYOK)"
+  },
+  "optionProvider": {
+    "message": "Provajder"
+  },
+  "optionApiKey": {
+    "message": "API ključ (čuva se samo lokalno)"
+  },
+  "optionModel": {
+    "message": "Model"
+  },
+  "optionBaseUrl": {
+    "message": "Prilagođeni osnovni URL (opciono)"
+  },
+  "optionSave": {
+    "message": "Sačuvaj"
+  },
+  "optionSaved": {
+    "message": "Sačuvano."
+  },
+  "errorTranslate": {
+    "message": "Prevođenje nije uspelo: $DETAIL$",
+    "placeholders": {
+      "detail": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionMore": {
+    "message": "više",
+    "description": "Divider label before the models.dev providers in the provider dropdown."
+  },
+  "optionCustomModel": {
+    "message": "Prilagođeni model…",
+    "description": "Dropdown option that reveals a free-text model id field."
+  },
+  "optionReasoning": {
+    "message": "Nivo zaključivanja",
+    "description": "How much reasoning effort the AI model should spend on a translation."
+  },
+  "optionReasoningLowest": {
+    "message": "Најнижи (подразумевано)",
+    "description": "Use the lowest reasoning level the selected model accepts."
+  },
+  "optionReasoningDefault": {
+    "message": "Podrazumevano od provajdera",
+    "description": "Send no reasoning parameter and let the provider decide."
+  },
+  "optionApiKeyHint": {
+    "message": "Čuva se lokalno samo u Thunderbirdu; zahtevi idu direktno ka vašem provajderu."
+  },
+  "providerPlaceholder": {
+    "message": "Изаберите добављача",
+    "description": "Disabled first row of the AI provider dropdown until the user picks a provider."
+  },
+  "providerRequiredForModel": {
+    "message": "Прво изаберите добављача",
+    "description": "Model dropdown placeholder while no AI provider has been chosen."
+  },
+  "providerRequiredError": {
+    "message": "Пре превођења изаберите AI добављача у подешавањима.",
+    "description": "Returned instead of a translation when the AI engine has no provider selected."
+  },
+  "btnOriginal": {
+    "message": "Оригинал",
+    "description": "Floating + block button group: the 'show original' engine button label"
+  },
+  "errorTranslationWithMessage": {
+    "message": "Грешка превода: $ERROR_MESSAGE$",
+    "placeholders": {
+      "ERROR_MESSAGE": {
+        "content": "$1",
+        "example": "Network error"
+      }
+    }
+  },
+  "errorAiNoResponse": {
+    "message": "Нема одговора од AI добављача. Проверите свој API кључ и назив модела."
+  },
+  "errorTranslationTimeout": {
+    "message": "Захтев за превођење је истекао"
+  },
+  "errorApiKeyNotFound": {
+    "message": "API кључ није пронађен!"
+  },
+  "errorNoTranslatableText": {
+    "message": "Ova poruka ne sadrži tekst za prevođenje."
+  },
+  "optionAppearance": {
+    "message": "Izgled"
+  },
+  "optionGoogleColor": {
+    "message": "Boja Google prevoda"
+  },
+  "optionAiColor": {
+    "message": "Boja AI prevoda"
+  },
+  "optionSaveFailed": {
+    "message": "Није могуће сачувати подешавања"
+  },
+  "optionAiSection": {
+    "message": "AI prevođenje"
+  },
+  "errorInsecureEndpoint": {
+    "message": "Prilagođena krajnja tačka mora koristiti https:// — običan http, ws i ftp su odbijeni jer bi slali API ključ i tekst poruke nešifrovano.",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "Pristup AI provajderu nije odobren. Ponovo izaberite provajdera i dozvolite pristup.",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  }
+}

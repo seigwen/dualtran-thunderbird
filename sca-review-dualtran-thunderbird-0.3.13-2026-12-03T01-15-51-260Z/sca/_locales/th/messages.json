@@ -1,0 +1,144 @@
+{
+  "extName": {
+    "message": "DualTran - แปลอีเมล"
+  },
+  "extDescription": {
+    "message": "แปลอีเมลแบบสองภาษา (ต้นฉบับ + คำแปล แบบเคียงข้างกัน) ใช้เอนจิน Google ฟรีเป็นค่าเริ่มต้น หรือนำโมเดล AI ของคุณมาใช้เอง (BYOK)"
+  },
+  "btnTranslate": {
+    "message": "แปลภาษา"
+  },
+  "btnShowOriginal": {
+    "message": "แสดงเฉพาะต้นฉบับ"
+  },
+  "btnComposeTranslate": {
+    "message": "แปลอีเมลนี้"
+  },
+  "btnTranslating": {
+    "message": "กำลังแปล..."
+  },
+  "optionsTitle": {
+    "message": "ตัวเลือก DualTran"
+  },
+  "optionTargetLang": {
+    "message": "แปลเป็น"
+  },
+  "optionEngine": {
+    "message": "เอนจิน"
+  },
+  "optionEngineGoogle": {
+    "message": "Google (ฟรี ไม่ต้องมีบัญชี)"
+  },
+  "optionEngineAi": {
+    "message": "โมเดล AI ของคุณเอง (BYOK)"
+  },
+  "optionProvider": {
+    "message": "ผู้ให้บริการ"
+  },
+  "optionApiKey": {
+    "message": "คีย์ API (จัดเก็บไว้ในเครื่องเท่านั้น)"
+  },
+  "optionModel": {
+    "message": "โมเดล"
+  },
+  "optionBaseUrl": {
+    "message": "URL ฐานที่กำหนดเอง (ไม่บังคับ)"
+  },
+  "optionSave": {
+    "message": "บันทึก"
+  },
+  "optionSaved": {
+    "message": "บันทึกแล้ว"
+  },
+  "errorTranslate": {
+    "message": "การแปลล้มเหลว: $DETAIL$",
+    "placeholders": {
+      "detail": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionMore": {
+    "message": "เพิ่มเติม",
+    "description": "Divider label before the models.dev providers in the provider dropdown."
+  },
+  "optionCustomModel": {
+    "message": "โมเดลที่กำหนดเอง…",
+    "description": "Dropdown option that reveals a free-text model id field."
+  },
+  "optionReasoning": {
+    "message": "ความพยายามในการให้เหตุผล",
+    "description": "How much reasoning effort the AI model should spend on a translation."
+  },
+  "optionReasoningLowest": {
+    "message": "ต่ำสุด (ค่าเริ่มต้น)",
+    "description": "Use the lowest reasoning level the selected model accepts."
+  },
+  "optionReasoningDefault": {
+    "message": "ค่าเริ่มต้นของผู้ให้บริการ",
+    "description": "Send no reasoning parameter and let the provider decide."
+  },
+  "optionApiKeyHint": {
+    "message": "จัดเก็บไว้ในเครื่องนี้ใน Thunderbird เท่านั้น คำขอจะส่งตรงไปยังผู้ให้บริการของคุณ"
+  },
+  "providerPlaceholder": {
+    "message": "เลือกผู้ให้บริการ",
+    "description": "Disabled first row of the AI provider dropdown until the user picks a provider."
+  },
+  "providerRequiredForModel": {
+    "message": "เลือกผู้ให้บริการก่อน",
+    "description": "Model dropdown placeholder while no AI provider has been chosen."
+  },
+  "providerRequiredError": {
+    "message": "เลือกผู้ให้บริการ AI ในการตั้งค่าก่อนแปล",
+    "description": "Returned instead of a translation when the AI engine has no provider selected."
+  },
+  "btnOriginal": {
+    "message": "ต้นฉบับ",
+    "description": "Floating + block button group: the 'show original' engine button label"
+  },
+  "errorTranslationWithMessage": {
+    "message": "ข้อผิดพลาดในการแปล: $ERROR_MESSAGE$",
+    "placeholders": {
+      "ERROR_MESSAGE": {
+        "content": "$1",
+        "example": "Network error"
+      }
+    }
+  },
+  "errorAiNoResponse": {
+    "message": "ไม่มีการตอบกลับจากผู้ให้บริการ AI โปรดตรวจสอบคีย์ API และชื่อโมเดลของคุณ"
+  },
+  "errorTranslationTimeout": {
+    "message": "คำขอแปลหมดเวลา"
+  },
+  "errorApiKeyNotFound": {
+    "message": "ไม่พบคีย์ API!"
+  },
+  "errorNoTranslatableText": {
+    "message": "ข้อความนี้ไม่มีข้อความที่สามารถแปลได้"
+  },
+  "optionAppearance": {
+    "message": "รูปลักษณ์"
+  },
+  "optionGoogleColor": {
+    "message": "สีการแปลของ Google"
+  },
+  "optionAiColor": {
+    "message": "สีการแปลของ AI"
+  },
+  "optionSaveFailed": {
+    "message": "ไม่สามารถบันทึกการตั้งค่าได้"
+  },
+  "optionAiSection": {
+    "message": "การแปลด้วย AI"
+  },
+  "errorInsecureEndpoint": {
+    "message": "ปลายทางที่กำหนดเองต้องใช้ https:// — http, ws และ ftp แบบธรรมดาจะถูกปฏิเสธ เนื่องจากจะส่งคีย์ API และข้อความโดยไม่เข้ารหัส",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "ไม่ได้รับอนุญาตให้เข้าถึงผู้ให้บริการ AI โปรดเลือกผู้ให้บริการอีกครั้งและอนุญาตการเข้าถึง",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  }
+}

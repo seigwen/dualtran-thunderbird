@@ -55,7 +55,7 @@ describe("manifest guards", () => {
 
   it("ships locales, options and icons", () => {
     expect(manifest.default_locale).toBe("en");
-    expect(manifest.options_ui.page).toBe("options/options.html");
+    expect(manifest.options_ui.page).toBe("options/settings.html");
     for (const size of ["16", "32", "64", "128"]) {
       expect(manifest.icons[size]).toBeTruthy();
     }

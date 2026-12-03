@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "Der Zugriff auf den KI-Anbieter wurde nicht gewährt. Wähle den Anbieter erneut und erlaube den Zugriff.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "Netzwerkzugriff erlauben"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran benötigt deine Erlaubnis, um den gewählten KI-Anbieter zu erreichen."
   }
 }

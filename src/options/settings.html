@@ -1,0 +1,78 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title data-i18n="optionsTitle">DualTran Options</title>
+  <style>
+    /* Thunderbird renders options_ui inside a browser element whose own overflow
+       is hidden: without scrolling on the document, every control below the fold
+       (Custom base URL included) cannot be reached by wheel, Page Down or Tab.
+       Scroll on `html`, not on `body`.
+       Do NOT put `height: 100%` on html/body: when the host hands the options
+       frame an auto or zero height (it does in the embedded side-by-side view),
+       100% resolves to 0 and the entire form collapses - the panel renders empty
+       even though the DOM is fine. `min-height` keeps the natural content height
+       while still filling a tall frame. */
+    html { height: auto; min-height: 100vh; overflow-y: auto; }
+    body { font: 14px/1.6 system-ui, sans-serif; margin: 16px; min-width: 340px;
+           min-height: 100vh; box-sizing: border-box; }
+    h1 { font-size: 16px; margin: 0 0 12px; }
+    label { display: block; margin: 10px 0 2px; font-weight: 600; }
+    input[type="text"], select { width: 100%; box-sizing: border-box; padding: 4px 6px; }
+    fieldset { border: 1px solid #ccc; border-radius: 6px; margin: 12px 0; padding: 4px 12px 12px; }
+    #ai-fields[hidden] { display: none; }
+    button { margin-top: 12px; padding: 6px 16px; }
+    .muted { color: #666; font-size: 12px; }
+    input[type="color"] { width: 64px; height: 28px; padding: 0 2px; }
+    #ai-fields { margin-top: 26px; }
+    #appearance label { margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1 data-i18n="optionsTitle">DualTran Options</h1>
+
+  <label data-i18n="optionTargetLang" for="targetLang">Translate into</label>
+  <select id="targetLang"></select>
+
+  <!-- No engine picker: the floating Original / Google / AI group chooses the
+       engine per click, so a stored "default engine" only ever acted as an
+       unused fallback. The AI fields are always shown because the AI button is
+       always one click away. -->
+  <fieldset id="ai-fields">
+    <legend data-i18n="optionAiSection">AI Translation</legend>
+    <label data-i18n="optionProvider" for="provider">Provider</label>
+    <select id="provider"></select>
+    <label data-i18n="optionApiKey" for="apiKey">API key</label>
+    <!-- password: this node screenshots the page during installs and a plain field
+         leaked the operator's BYOK key. Deliberately diverges from the Chrome build. -->
+    <input type="password" id="apiKey" autocomplete="off" />
+    <label data-i18n="optionModel" for="model">Model</label>
+    <select id="modelSelect"></select>
+    <label data-i18n="optionCustomModel" for="model" id="customModelLabel" hidden>Custom model</label>
+    <input type="text" id="model" placeholder="" hidden />
+    <label data-i18n="optionReasoning" for="reasoning">Reasoning effort</label>
+    <select id="reasoning"></select>
+    <label data-i18n="optionBaseUrl" for="baseURL">Custom base URL</label>
+    <input type="text" id="baseURL" placeholder="" />
+    <div id="hostAccess" hidden>
+      <p class="muted" data-i18n="optionHostAccessHint">DualTran needs your permission to reach the AI provider you chose.</p>
+      <button type="button" id="grantHostAccess" data-i18n="optionGrantHostAccess">Grant network access</button>
+    </div>
+    <p class="muted" data-i18n="optionApiKeyHint">Stored locally in Thunderbird only; requests go straight to your provider.</p>
+  </fieldset>
+
+  <fieldset id="appearance">
+    <legend data-i18n="optionAppearance">Appearance</legend>
+    <label data-i18n="optionGoogleColor" for="translatedColor">Google translation colour</label>
+    <input type="color" id="translatedColor" />
+    <label data-i18n="optionAiColor" for="aiTranslatedColor">AI translation colour</label>
+    <input type="color" id="aiTranslatedColor" />
+  </fieldset>
+
+  <span id="status" class="muted" role="status" aria-live="polite"></span>
+
+  <script src="catalog.js?v=321"></script>
+  <script src="languages.js?v=321"></script>
+  <script src="options.js?v=321"></script>
+</body>
+</html>

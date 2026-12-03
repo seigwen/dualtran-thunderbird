@@ -1,0 +1,144 @@
+{
+  "extName": {
+    "message": "DualTran - E-mailoversættelse"
+  },
+  "extDescription": {
+    "message": "Tosproget e-mailoversættelse (original + oversættelse, side om side). Google-motor gratis som standard; medbring din egen AI-model (BYOK)."
+  },
+  "btnTranslate": {
+    "message": "Oversæt"
+  },
+  "btnShowOriginal": {
+    "message": "Vis kun original"
+  },
+  "btnComposeTranslate": {
+    "message": "Oversæt denne e-mail"
+  },
+  "btnTranslating": {
+    "message": "Oversætter..."
+  },
+  "optionsTitle": {
+    "message": "DualTran-indstillinger"
+  },
+  "optionTargetLang": {
+    "message": "Oversæt til"
+  },
+  "optionEngine": {
+    "message": "Motor"
+  },
+  "optionEngineGoogle": {
+    "message": "Google (gratis, ingen konto nødvendig)"
+  },
+  "optionEngineAi": {
+    "message": "Din egen AI-model (BYOK)"
+  },
+  "optionProvider": {
+    "message": "Udbyder"
+  },
+  "optionApiKey": {
+    "message": "API-nøgle (gemmes kun lokalt)"
+  },
+  "optionModel": {
+    "message": "Model"
+  },
+  "optionBaseUrl": {
+    "message": "Brugerdefineret basis-URL (valgfri)"
+  },
+  "optionSave": {
+    "message": "Gem"
+  },
+  "optionSaved": {
+    "message": "Gemt."
+  },
+  "errorTranslate": {
+    "message": "Oversættelse mislykkedes: $DETAIL$",
+    "placeholders": {
+      "detail": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionMore": {
+    "message": "mere",
+    "description": "Divider label before the models.dev providers in the provider dropdown."
+  },
+  "optionCustomModel": {
+    "message": "Brugerdefineret model…",
+    "description": "Dropdown option that reveals a free-text model id field."
+  },
+  "optionReasoning": {
+    "message": "Resonneringsindsats",
+    "description": "How much reasoning effort the AI model should spend on a translation."
+  },
+  "optionReasoningLowest": {
+    "message": "Laveste (standard)",
+    "description": "Use the lowest reasoning level the selected model accepts."
+  },
+  "optionReasoningDefault": {
+    "message": "Udbyderens standard",
+    "description": "Send no reasoning parameter and let the provider decide."
+  },
+  "optionApiKeyHint": {
+    "message": "Gemmes kun lokalt i Thunderbird; forespørgsler sendes direkte til din udbyder."
+  },
+  "providerPlaceholder": {
+    "message": "Vælg en udbyder",
+    "description": "Disabled first row of the AI provider dropdown until the user picks a provider."
+  },
+  "providerRequiredForModel": {
+    "message": "Vælg en udbyder først",
+    "description": "Model dropdown placeholder while no AI provider has been chosen."
+  },
+  "providerRequiredError": {
+    "message": "Vælg en AI-udbyder i indstillingerne, før du oversætter.",
+    "description": "Returned instead of a translation when the AI engine has no provider selected."
+  },
+  "btnOriginal": {
+    "message": "Original",
+    "description": "Floating + block button group: the 'show original' engine button label"
+  },
+  "errorTranslationWithMessage": {
+    "message": "Oversættelsesfejl: $ERROR_MESSAGE$",
+    "placeholders": {
+      "ERROR_MESSAGE": {
+        "content": "$1",
+        "example": "Network error"
+      }
+    }
+  },
+  "errorAiNoResponse": {
+    "message": "Intet svar fra AI-udbyderen. Kontrollér venligst din API-nøgle og modelnavn."
+  },
+  "errorTranslationTimeout": {
+    "message": "Oversættelsesanmodning fik timeout"
+  },
+  "errorApiKeyNotFound": {
+    "message": "API-nøgle ikke fundet!"
+  },
+  "errorNoTranslatableText": {
+    "message": "Denne meddelelse har ingen tekst, der kan oversættes."
+  },
+  "optionAppearance": {
+    "message": "Udseende"
+  },
+  "optionGoogleColor": {
+    "message": "Google-oversættelsesfarve"
+  },
+  "optionAiColor": {
+    "message": "AI-oversættelsesfarve"
+  },
+  "optionSaveFailed": {
+    "message": "Kunne ikke gemme indstillingerne"
+  },
+  "optionAiSection": {
+    "message": "AI-oversættelse"
+  },
+  "errorInsecureEndpoint": {
+    "message": "Det brugerdefinerede endpoint skal bruge https:// — almindelig http, ws og ftp afvises, fordi de ville sende API-nøglen og beskedteksten ukrypteret",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "Adgang til AI-udbyderen blev ikke givet. Vælg udbyderen igen, og tillad adgang",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  }
+}

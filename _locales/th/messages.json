@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "ไม่ได้รับอนุญาตให้เข้าถึงผู้ให้บริการ AI โปรดเลือกผู้ให้บริการอีกครั้งและอนุญาตการเข้าถึง",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "อนุญาตการเข้าถึงเครือข่าย"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran ต้องการสิทธิ์ของคุณเพื่อเชื่อมต่อกับผู้ให้บริการ AI ที่คุณเลือก"
   }
 }

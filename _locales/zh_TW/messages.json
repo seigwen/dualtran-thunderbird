@@ -134,5 +134,11 @@
   },
   "errorHostPermission": {
     "message": "未取得存取 AI 服務商主機的權限。請重新選擇一次服務商並允許存取。"
+  },
+  "optionGrantHostAccess": {
+    "message": "授予網路存取權限"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran 需要你的授權才能連線所選的 AI 服務商。"
   }
 }

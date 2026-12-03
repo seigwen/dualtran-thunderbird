@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "Az AI-szolgáltatóhoz való hozzáférés nem lett engedélyezve. Válaszd ki újra a szolgáltatót, és engedélyezd a hozzáférést.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "Hálózati hozzáférés engedélyezése"
+  },
+  "optionHostAccessHint": {
+    "message": "A DualTrannak engedélyre van szüksége a kiválasztott AI-szolgáltató eléréséhez."
   }
 }

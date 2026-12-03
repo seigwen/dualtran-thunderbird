@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "הגישה לספק ה-AI לא אושרה. בחר שוב את הספק ואשר גישה.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "אפשר גישה לרשת"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran זקוק להרשאה שלך כדי להתחבר לספק ה-AI שבחרת."
   }
 }

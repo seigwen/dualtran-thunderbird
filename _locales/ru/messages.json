@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "Доступ к поставщику ИИ не предоставлен. Выберите поставщика снова и разрешите доступ.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "Разрешить доступ к сети"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran требуется ваше разрешение для подключения к выбранному поставщику ИИ."
   }
 }

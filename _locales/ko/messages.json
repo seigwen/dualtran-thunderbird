@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "AI 제공자에 대한 접근이 허용되지 않았습니다. 제공자를 다시 선택하고 접근을 허용하세요.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "네트워크 접근 허용"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran이 선택한 AI 제공업체에 연결하려면 권한이 필요합니다."
   }
 }

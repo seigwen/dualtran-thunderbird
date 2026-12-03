@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "AI تەمىنلىگۈچىگە كىرىش ھوقۇقى بېرىلمىدى. تەمىنلىگۈچىنى قايتا تاللاپ، كىرىش ھوقۇقىنى بېرىڭ.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "تورغا كىرىشنى رۇخسەت قىلىش"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran تاللىغان AI مۇلازىمېتىرىغا ئۇلىنىش ئۈچۈن رۇخسىتىڭىزگە ئېھتىياجلانيدۇ."
   }
 }

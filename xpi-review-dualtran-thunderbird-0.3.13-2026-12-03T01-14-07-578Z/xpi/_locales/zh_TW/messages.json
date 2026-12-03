@@ -1,0 +1,138 @@
+{
+  "extName": {
+    "message": "DualTran - 郵件翻譯"
+  },
+  "extDescription": {
+    "message": "雙語郵件翻譯（原文與譯文並排）。預設使用免費的 Google 引擎；也可帶上自己的 AI 模型（BYOK）。"
+  },
+  "btnTranslate": {
+    "message": "翻譯"
+  },
+  "btnShowOriginal": {
+    "message": "只顯示原文"
+  },
+  "btnComposeTranslate": {
+    "message": "翻譯這封郵件"
+  },
+  "btnTranslating": {
+    "message": "翻譯中…"
+  },
+  "optionsTitle": {
+    "message": "DualTran 設定"
+  },
+  "optionTargetLang": {
+    "message": "翻譯成"
+  },
+  "optionEngine": {
+    "message": "引擎"
+  },
+  "optionEngineGoogle": {
+    "message": "Google（免費，無需帳號）"
+  },
+  "optionEngineAi": {
+    "message": "使用自己的 AI 模型（BYOK）"
+  },
+  "optionProvider": {
+    "message": "服務商"
+  },
+  "optionApiKey": {
+    "message": "API key（僅儲存於本機）"
+  },
+  "optionModel": {
+    "message": "模型"
+  },
+  "optionBaseUrl": {
+    "message": "自訂 base URL（選填）"
+  },
+  "optionSave": {
+    "message": "儲存"
+  },
+  "optionSaved": {
+    "message": "已儲存。"
+  },
+  "errorTranslate": {
+    "message": "翻譯失敗：$DETAIL$",
+    "placeholders": {
+      "detail": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionMore": {
+    "message": "更多",
+    "description": "Divider label before the models.dev providers in the provider dropdown."
+  },
+  "optionCustomModel": {
+    "message": "自訂模型…",
+    "description": "Dropdown option that reveals a free-text model id field."
+  },
+  "optionReasoning": {
+    "message": "推理強度",
+    "description": "How much reasoning effort the AI model should spend on a translation."
+  },
+  "optionReasoningLowest": {
+    "message": "最低（預設）",
+    "description": "Use the lowest reasoning level the selected model accepts."
+  },
+  "optionReasoningDefault": {
+    "message": "服務商預設",
+    "description": "Send no reasoning parameter and let the provider decide."
+  },
+  "optionApiKeyHint": {
+    "message": "只儲存在本機 Thunderbird 裡；請求直接送往你的服務商。"
+  },
+  "providerPlaceholder": {
+    "message": "請選擇 AI 提供商"
+  },
+  "providerRequiredForModel": {
+    "message": "請先選擇提供商"
+  },
+  "providerRequiredError": {
+    "message": "翻譯前請先在設定中選擇 AI 提供商。"
+  },
+  "btnOriginal": {
+    "message": "原文"
+  },
+  "errorTranslationWithMessage": {
+    "message": "翻譯錯誤：$ERROR_MESSAGE$",
+    "placeholders": {
+      "ERROR_MESSAGE": {
+        "content": "$1",
+        "example": "Network error"
+      }
+    }
+  },
+  "errorAiNoResponse": {
+    "message": "AI 服務未傳回回應，請檢查 API Key 和模型名稱是否正確。"
+  },
+  "errorTranslationTimeout": {
+    "message": "翻譯請求逾時"
+  },
+  "errorApiKeyNotFound": {
+    "message": "找不到 API 金鑰！"
+  },
+  "errorNoTranslatableText": {
+    "message": "這封郵件沒有可翻譯的正文。"
+  },
+  "optionAppearance": {
+    "message": "外觀"
+  },
+  "optionGoogleColor": {
+    "message": "Google 譯文顏色"
+  },
+  "optionAiColor": {
+    "message": "AI 譯文顏色"
+  },
+  "optionSaveFailed": {
+    "message": "設定儲存失敗"
+  },
+  "optionAiSection": {
+    "message": "AI 翻譯設定"
+  },
+  "errorInsecureEndpoint": {
+    "message": "自訂介面必須使用 https:// —— 明文 http、ws 和 ftp 均會被拒絕，以免 API 金鑰和郵件內容以明文傳送。"
+  },
+  "errorHostPermission": {
+    "message": "未取得存取 AI 服務商主機的權限。請重新選擇一次服務商並允許存取。"
+  }
+}

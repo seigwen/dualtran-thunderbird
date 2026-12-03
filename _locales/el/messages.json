@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "Δεν παραχωρήθηκε πρόσβαση στον πάροχο AI. Επιλέξτε ξανά τον πάροχο και επιτρέψτε την πρόσβαση.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "Να επιτραπεί η πρόσβαση δικτύου"
+  },
+  "optionHostAccessHint": {
+    "message": "Το DualTran χρειάζεται την άδειά σας για να συνδεθεί με τον πάροχο AI που επιλέξατε."
   }
 }

@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "AIプロバイダーへのアクセスが許可されていません。プロバイダーを再度選択し、アクセスを許可してください",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "ネットワークへのアクセスを許可"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran が選択した AI プロバイダーに接続するには、許可が必要です。"
   }
 }

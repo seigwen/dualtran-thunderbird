@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "L'accesso al provider AI non è stato concesso. Scegli di nuovo il provider e consenti l'accesso.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "Consenti accesso alla rete"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran ha bisogno del tuo permesso per raggiungere il provider AI che hai scelto."
   }
 }

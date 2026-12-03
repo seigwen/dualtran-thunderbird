@@ -54,6 +54,10 @@
     <select id="reasoning"></select>
     <label data-i18n="optionBaseUrl" for="baseURL">Custom base URL</label>
     <input type="text" id="baseURL" placeholder="" />
+    <div id="hostAccess" hidden>
+      <p class="muted" data-i18n="optionHostAccessHint">DualTran needs your permission to reach the AI provider you chose.</p>
+      <button type="button" id="grantHostAccess" data-i18n="optionGrantHostAccess">Grant network access</button>
+    </div>
     <p class="muted" data-i18n="optionApiKeyHint">Stored locally in Thunderbird only; requests go straight to your provider.</p>
   </fieldset>
 

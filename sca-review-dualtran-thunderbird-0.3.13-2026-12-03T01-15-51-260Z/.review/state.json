@@ -1,0 +1,28 @@
+{
+ "submission": {
+  "xpi": "/root/DualTran-hosts/dualtran-thunderbird/dualtran-thunderbird-0.3.13.xpi",
+  "experiments": false
+ },
+ "kind": "sca",
+ "flags": {
+  "cache-schema-dir": "/root/DualTran-hosts/dualtran-thunderbird/WEBEXT-LINTER-CACHE/schema",
+  "cache-hash-db-dir": "/root/DualTran-hosts/dualtran-thunderbird/WEBEXT-LINTER-CACHE/mozilla-hash-db",
+  "cache-cdn-lookup-dir": "/root/DualTran-hosts/dualtran-thunderbird/WEBEXT-LINTER-CACHE/cdn-lookup",
+  "cache-npm-registry-dir": "/root/DualTran-hosts/dualtran-thunderbird/WEBEXT-LINTER-CACHE/npm-registry",
+  "cache-sources-dir": "/root/DualTran-hosts/dualtran-thunderbird/WEBEXT-LINTER-CACHE/sources",
+  "cache-experiments-dir": "/root/DualTran-hosts/dualtran-thunderbird/WEBEXT-LINTER-CACHE/experiments"
+ },
+ "folders": {
+  "xpi": "/root/DualTran-hosts/dualtran-thunderbird/sca-review-dualtran-thunderbird-0.3.13-2026-12-03T01-15-51-260Z/xpi",
+  "sca": "/root/DualTran-hosts/dualtran-thunderbird/sca-review-dualtran-thunderbird-0.3.13-2026-12-03T01-15-51-260Z/sca"
+ },
+ "verification": null,
+ "earlyExit": {
+  "checksRun": [
+   "experiment-not-allowed",
+   "lockfile-injection"
+  ],
+  "passed": true
+ },
+ "digest": "934bfdacf053dc41b293151354b3f76ede96e1c8c161e55bb7fef96f47c2c695"
+}

@@ -1,0 +1,144 @@
+{
+  "extName": {
+    "message": "DualTran - E-posvertaling"
+  },
+  "extDescription": {
+    "message": "Tweetalige e-posvertaling (oorspronklike + vertaling, langs mekaar). Google-enjin gratis by verstek; bring jou eie KI-model (BYOK)."
+  },
+  "btnTranslate": {
+    "message": "Vertaal"
+  },
+  "btnShowOriginal": {
+    "message": "Wys slegs oorspronklike"
+  },
+  "btnComposeTranslate": {
+    "message": "Vertaal hierdie e-pos"
+  },
+  "btnTranslating": {
+    "message": "Vertaal tans..."
+  },
+  "optionsTitle": {
+    "message": "DualTran-opsies"
+  },
+  "optionTargetLang": {
+    "message": "Vertaal na"
+  },
+  "optionEngine": {
+    "message": "Enjin"
+  },
+  "optionEngineGoogle": {
+    "message": "Google (gratis, geen rekening nodig)"
+  },
+  "optionEngineAi": {
+    "message": "Jou eie KI-model (BYOK)"
+  },
+  "optionProvider": {
+    "message": "Verskaffer"
+  },
+  "optionApiKey": {
+    "message": "API-sleutel (slegs plaaslik gestoor)"
+  },
+  "optionModel": {
+    "message": "Model"
+  },
+  "optionBaseUrl": {
+    "message": "Pasgemaakte basis-URL (opsioneel)"
+  },
+  "optionSave": {
+    "message": "Stoor"
+  },
+  "optionSaved": {
+    "message": "Gestoor."
+  },
+  "errorTranslate": {
+    "message": "Vertaling het misluk: $DETAIL$",
+    "placeholders": {
+      "detail": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionMore": {
+    "message": "meer",
+    "description": "Divider label before the models.dev providers in the provider dropdown."
+  },
+  "optionCustomModel": {
+    "message": "Pasgemaakte model…",
+    "description": "Dropdown option that reveals a free-text model id field."
+  },
+  "optionReasoning": {
+    "message": "Redenasie-inspanning",
+    "description": "How much reasoning effort the AI model should spend on a translation."
+  },
+  "optionReasoningLowest": {
+    "message": "Laagste (standaard)",
+    "description": "Use the lowest reasoning level the selected model accepts."
+  },
+  "optionReasoningDefault": {
+    "message": "Verskaffer verstek",
+    "description": "Send no reasoning parameter and let the provider decide."
+  },
+  "optionApiKeyHint": {
+    "message": "Word slegs plaaslik in Thunderbird gestoor; versoeke gaan reguit na jou verskaffer."
+  },
+  "providerPlaceholder": {
+    "message": "Kies 'n verskaffer",
+    "description": "Disabled first row of the AI provider dropdown until the user picks a provider."
+  },
+  "providerRequiredForModel": {
+    "message": "Kies eers 'n verskaffer",
+    "description": "Model dropdown placeholder while no AI provider has been chosen."
+  },
+  "providerRequiredError": {
+    "message": "Kies voor vertaling 'n KI-verskaffer in die instellings.",
+    "description": "Returned instead of a translation when the AI engine has no provider selected."
+  },
+  "btnOriginal": {
+    "message": "Oorspronklik",
+    "description": "Floating + block button group: the 'show original' engine button label"
+  },
+  "errorTranslationWithMessage": {
+    "message": "Vertaalfout: $ERROR_MESSAGE$",
+    "placeholders": {
+      "ERROR_MESSAGE": {
+        "content": "$1",
+        "example": "Network error"
+      }
+    }
+  },
+  "errorAiNoResponse": {
+    "message": "Geen antwoord van AI-verskaffer nie. Verifieer asseblief jou API-sleutel en modelnaam."
+  },
+  "errorTranslationTimeout": {
+    "message": "Vertalingsversoek het uitgetel"
+  },
+  "errorApiKeyNotFound": {
+    "message": "API-sleutel nie gevind nie!"
+  },
+  "errorNoTranslatableText": {
+    "message": "Hierdie boodskap het geen vertaalbare teks nie."
+  },
+  "optionAppearance": {
+    "message": "Voorkoms"
+  },
+  "optionGoogleColor": {
+    "message": "Google-vertalingskleur"
+  },
+  "optionAiColor": {
+    "message": "AI-vertalingskleur"
+  },
+  "optionSaveFailed": {
+    "message": "Kon nie die instellings stoor nie"
+  },
+  "optionAiSection": {
+    "message": "KI-vertaling"
+  },
+  "errorInsecureEndpoint": {
+    "message": "Die pasgemaakte eindpunt moet https:// gebruik — gewone http, ws en ftp word geweier omdat dit die API-sleutel en boodskapteks onversleuteld sou stuur.",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "Toegang tot die KI-verskaffer is nie toegestaan nie. Kies weer die verskaffer en staan toegang toe.",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  }
+}

@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "دسترسی به ارائه‌دهنده هوش مصنوعی اعطا نشد. دوباره ارائه‌دهنده را انتخاب کنید و اجازه دسترسی بدهید.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "اجازه دسترسی به شبکه"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran برای اتصال به ارائه‌دهنده هوش مصنوعی انتخاب‌شده به اجازه شما نیاز دارد."
   }
 }

@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "Åtkomst till AI-leverantören beviljades inte. Välj leverantören igen och tillåt åtkomst.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "Tillåt nätverksåtkomst"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran behöver ditt tillstånd för att nå AI-leverantören du valde."
   }
 }

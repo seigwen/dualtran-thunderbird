@@ -1,7 +1,7 @@
-# Source-code submission — DualTran for Thunderbird 0.3.13
+# Source-code submission — DualTran for Thunderbird 0.3.23
 
 This archive accompanies the listed add-on **DualTran - Email Translation**
-(version 0.3.13) submitted to addons.thunderbird.net. It contains the complete,
+(version 0.3.23) submitted to addons.thunderbird.net. It contains the complete,
 unminified source of the add-on — including the previously external
 `dualtran` translation core, now vendored as a local package — plus everything
 needed to reproduce the submitted package.
@@ -9,14 +9,14 @@ needed to reproduce the submitted package.
 ## Source of record
 
 - Repository: https://github.com/seigwen/dualtran-thunderbird
-- Tag: `v0.3.13` (this archive is `git archive v0.3.13`)
+- Tag: `v0.3.23` (this archive is `git archive v0.3.23`)
 - The extension's public catalogue is built from `_locales/**` (38 locales,
-  40 keys each).
+  42 keys each).
 
 ## What was submitted
 
 The submitted package is the **content of `dist/`** after `npm run build`
-(files at the archive root, no top-level folder). The 93 entries include:
+(files at the archive root, no top-level folder). The 94 entries include:
 
 | File | Role |
 |---|---|
@@ -24,7 +24,7 @@ The submitted package is the **content of `dist/`** after `npm run build`
 | `background.js` | persistent background page: script registration, message routing, translation engine (minified build output) |
 | `messageDisplay/content.js` | reading-pane content script |
 | `compose/content.js` | compose-window content script |
-| `options/options.html`, `options/options.js`, `options/catalog.js`, `options/languages.js` | settings page |
+| `options/settings.html`, `options/options.js`, `options/catalog.js`, `options/languages.js` | settings page (`options/options.html` is kept as a compatibility alias) |
 | `_locales/<38 codes>/messages.json` | UI strings |
 | `icons/16|32|64|128.png` | icons |
 
@@ -63,15 +63,15 @@ Other build-time dependencies come from npm per `package-lock.json`:
 npm ci
 npm run build
 npm run verify            # tests + rebuild + dist guards + i18n + e2e + conformance
-cd dist && zip -r ../dualtran-thunderbird-0.3.13.zip .
+cd dist && zip -r ../dualtran-thunderbird-0.3.23.zip .
 ```
 
 Notes:
 
 - Do **not** set `DT_SMOKE` / `DT_PROBE`; both are test-only build switches and
   default to off.
-- `npm run verify` in 0.3.13: 162 unit/integration tests, dist artifact guards,
-  `[locale-kit] 37 locales complete (40 keys each)`, `8/8` e2e scenarios, host
+- `npm run verify` in 0.3.23: 324 unit/integration tests, dist artifact guards,
+  `[locale-kit] 37 locales complete (42 keys each)`, `8/8` e2e scenarios, host
   conformance `PASS dualtran-thunderbird: 44 languages, 14 providers,
   38 locales (spec 2.1.0)`.
 
@@ -89,7 +89,7 @@ Notes:
 3. **Static copies** — `manifest.json`, `src/options/`, `_locales/`, `icons/`
    are copied into `dist/` unchanged.
 
-## Changes in 0.3.13 (ATN review response)
+## Changes in 0.3.23 (ATN review response)
 
 1. **Plaintext endpoints refused.** A user-entered custom base URL must be an
    absolute `https:` URL. `http:`, `ws:`, `ftp:` and bare hosts are rejected in
@@ -103,8 +103,12 @@ Notes:
    `file:vendor/dualtran-core` with full non-minified source in this archive.
 4. **Broad host grant removed.** `<all_urls>` is replaced by the two hosts every
    install needs (`translate.googleapis.com`, `models.dev`) plus an
-   **optional** `https://*/*` grant that the options page requests on demand
-   when an AI provider is chosen. Nothing broad is granted at install.
+   **optional** `https://*/*` grant. Nothing broad is granted at install.
+   The options page now shows an explicit **Grant network access** button;
+   `permissions.request()` is called directly from its click handler (the only
+   gesture Thunderbird honours for this prompt), and the button disappears once
+   the grant resolves. The page was renamed to `options/settings.html` so an
+   upgraded profile cannot keep serving the pre-0.3.13 page from the host cache.
 
 ## Reproducibility checks
 

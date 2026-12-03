@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "AI sağlayıcısına erişim izni verilmedi. Sağlayıcıyı yeniden seçin ve erişime izin verin.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "Ağ erişimine izin ver"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran, seçtiğiniz AI sağlayıcısına ulaşmak için izninize ihtiyaç duyar."
   }
 }

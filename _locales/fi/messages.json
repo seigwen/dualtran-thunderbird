@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "AI-palveluntarjoajaan ei myönnetty pääsyä. Valitse palveluntarjoaja uudelleen ja salli pääsy.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "Salli verkkoyhteys"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran tarvitsee luvan yhteyden muodostamiseen valitsemaasi tekoälypalveluun."
   }
 }

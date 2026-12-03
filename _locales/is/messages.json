@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "Aðgangur að AI-veitandanum var ekki veittur. Veldu veitandann aftur og leyfðu aðgang.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "Heimila netaðgang"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran þarf leyfi þitt til að ná sambandi við valinn gervigreindarþjónustuaðila."
   }
 }

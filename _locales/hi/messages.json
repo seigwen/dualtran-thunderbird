@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "AI प्रदाता तक पहुँच नहीं दी गई। प्रदाता को फिर से चुनें और पहुँच की अनुमति दें।",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "नेटवर्क पहुँच दें"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran को आपके चुने हुए AI प्रदाता तक पहुँचने के लिए आपकी अनुमति चाहिए।"
   }
 }

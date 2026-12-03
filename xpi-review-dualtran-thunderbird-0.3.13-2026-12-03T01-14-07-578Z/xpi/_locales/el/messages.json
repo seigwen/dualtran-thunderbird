@@ -1,0 +1,144 @@
+{
+  "extName": {
+    "message": "DualTran - Μετάφραση Email"
+  },
+  "extDescription": {
+    "message": "Δίγλωσση μετάφραση email (πρωτότυπο + μετάφραση, δίπλα-δίπλα). Μηχανή Google δωρεάν από προεπιλογή· φέρτε το δικό σας μοντέλο AI (BYOK)."
+  },
+  "btnTranslate": {
+    "message": "Μετάφραση"
+  },
+  "btnShowOriginal": {
+    "message": "Εμφάνιση μόνο πρωτοτύπου"
+  },
+  "btnComposeTranslate": {
+    "message": "Μετάφραση αυτού του email"
+  },
+  "btnTranslating": {
+    "message": "Μετάφραση..."
+  },
+  "optionsTitle": {
+    "message": "Επιλογές DualTran"
+  },
+  "optionTargetLang": {
+    "message": "Μετάφραση σε"
+  },
+  "optionEngine": {
+    "message": "Μηχανή"
+  },
+  "optionEngineGoogle": {
+    "message": "Google (δωρεάν, χωρίς λογαριασμό)"
+  },
+  "optionEngineAi": {
+    "message": "Το δικό σας μοντέλο AI (BYOK)"
+  },
+  "optionProvider": {
+    "message": "Πάροχος"
+  },
+  "optionApiKey": {
+    "message": "Κλειδί API (αποθηκεύεται μόνο τοπικά)"
+  },
+  "optionModel": {
+    "message": "Μοντέλο"
+  },
+  "optionBaseUrl": {
+    "message": "Προσαρμοσμένο βασικό URL (προαιρετικό)"
+  },
+  "optionSave": {
+    "message": "Αποθήκευση"
+  },
+  "optionSaved": {
+    "message": "Αποθηκεύτηκε."
+  },
+  "errorTranslate": {
+    "message": "Η μετάφραση απέτυχε: $DETAIL$",
+    "placeholders": {
+      "detail": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionMore": {
+    "message": "περισσότερα",
+    "description": "Divider label before the models.dev providers in the provider dropdown."
+  },
+  "optionCustomModel": {
+    "message": "Προσαρμοσμένο μοντέλο…",
+    "description": "Dropdown option that reveals a free-text model id field."
+  },
+  "optionReasoning": {
+    "message": "Προσπάθεια συλλογισμού",
+    "description": "How much reasoning effort the AI model should spend on a translation."
+  },
+  "optionReasoningLowest": {
+    "message": "Χαμηλότερο (προεπιλογή)",
+    "description": "Use the lowest reasoning level the selected model accepts."
+  },
+  "optionReasoningDefault": {
+    "message": "Προεπιλογή παρόχου",
+    "description": "Send no reasoning parameter and let the provider decide."
+  },
+  "optionApiKeyHint": {
+    "message": "Αποθηκεύεται τοπικά μόνο στο Thunderbird· τα αιτήματα πηγαίνουν απευθείας στον πάροχό σας."
+  },
+  "providerPlaceholder": {
+    "message": "Επιλέξτε πάροχο",
+    "description": "Disabled first row of the AI provider dropdown until the user picks a provider."
+  },
+  "providerRequiredForModel": {
+    "message": "Επιλέξτε πρώτα πάροχο",
+    "description": "Model dropdown placeholder while no AI provider has been chosen."
+  },
+  "providerRequiredError": {
+    "message": "Επιλέξτε πάροχο AI στις ρυθμίσεις πριν τη μετάφραση.",
+    "description": "Returned instead of a translation when the AI engine has no provider selected."
+  },
+  "btnOriginal": {
+    "message": "Πρωτότυπο",
+    "description": "Floating + block button group: the 'show original' engine button label"
+  },
+  "errorTranslationWithMessage": {
+    "message": "Σφάλμα μετάφρασης: $ERROR_MESSAGE$",
+    "placeholders": {
+      "ERROR_MESSAGE": {
+        "content": "$1",
+        "example": "Network error"
+      }
+    }
+  },
+  "errorAiNoResponse": {
+    "message": "Καμία απάντηση από τον πάροχο AI. Επαληθεύστε το κλειδί API και το όνομα του μοντέλου σας."
+  },
+  "errorTranslationTimeout": {
+    "message": "Το αίτημα μετάφρασης έληξε"
+  },
+  "errorApiKeyNotFound": {
+    "message": "Το κλειδί API δεν βρέθηκε!"
+  },
+  "errorNoTranslatableText": {
+    "message": "Αυτό το μήνυμα δεν περιέχει μεταφράσιμο κείμενο."
+  },
+  "optionAppearance": {
+    "message": "Εμφάνιση"
+  },
+  "optionGoogleColor": {
+    "message": "Χρώμα μετάφρασης Google"
+  },
+  "optionAiColor": {
+    "message": "Χρώμα μετάφρασης AI"
+  },
+  "optionSaveFailed": {
+    "message": "Δεν ήταν δυνατή η αποθήκευση των ρυθμίσεων"
+  },
+  "optionAiSection": {
+    "message": "Μετάφραση AI"
+  },
+  "errorInsecureEndpoint": {
+    "message": "Το προσαρμοσμένο endpoint πρέπει να χρησιμοποιεί https:// — τα απλά http, ws και ftp απορρίπτονται επειδή θα έστελναν το κλειδί API και το κείμενο του μηνύματος χωρίς κρυπτογράφηση.",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "Δεν παραχωρήθηκε πρόσβαση στον πάροχο AI. Επιλέξτε ξανά τον πάροχο και επιτρέψτε την πρόσβαση.",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  }
+}

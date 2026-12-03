@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "Доступ до постачальника ШІ не надано. Виберіть постачальника ще раз і дозвольте доступ.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "Дозволити доступ до мережі"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran потребує вашого дозволу для підключення до обраного постачальника ШІ."
   }
 }

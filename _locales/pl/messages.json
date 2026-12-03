@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "Dostęp do dostawcy AI nie został przyznany. Wybierz dostawcę ponownie i zezwól na dostęp",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "Zezwól na dostęp do sieci"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran potrzebuje Twojej zgody, aby połączyć się z wybranym dostawcą AI."
   }
 }

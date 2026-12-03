@@ -9,6 +9,8 @@
   const $ = (id) => document.getElementById(id);
   const langSel = $("targetLang");
   const providerSel = $("provider");
+  const hostAccess = $("hostAccess");
+  const grantBtn = $("grantHostAccess");
   const modelSel = $("modelSelect");
   const modelInput = $("model");
   const customLabel = $("customModelLabel");
@@ -205,6 +207,7 @@
     $("translatedColor").value = stored.translatedColor || "#1d4ed8";
     $("aiTranslatedColor").value = stored.aiTranslatedColor || "#7c3aed";
   })();
+  refreshHostAccess();
 
   providerSel.addEventListener("change", () => {
     if (!providerChosen()) {
@@ -214,11 +217,10 @@
     }
     lastProvider = providerSel.value;
     // BYOK talks to arbitrary https hosts, so the manifest only asks for the
-    // provider origin on demand. This runs inside the user's change gesture,
-    // which is what permissions.request requires.
-    ensureProviderAccess().then((granted) => {
-      if (!granted) showStatus(t("errorHostPermission"), true);
-    });
+    // provider origin on demand. The change event is not a reliable user
+    // gesture in Thunderbird: the options page shows an explicit grant button
+    // instead (see #grantHostAccess).
+    refreshHostAccess();
     renderEndpointPlaceholder();
     syncEndpoint();
     renderModels("");
@@ -249,21 +251,32 @@
     showStatus.timer = setTimeout(() => (el.textContent = ""), 2500);
   }
 
-  /**
-   * Ask for the optional https host grant. Only call from a user gesture:
-   * Firefox rejects permissions.request outside one. The manifest keeps
-   * Google + models.dev static and leaves every BYOK provider to this grant.
-   */
-  async function ensureProviderAccess() {
-    if (!api.permissions || typeof api.permissions.request !== "function") return true;
-    const origins = ["https://*/*"];
-    try {
-      if (await api.permissions.contains({ origins })) return true;
-      return await api.permissions.request({ origins });
-    } catch (_) {
-      return false;
-    }
+  const HOST_ORIGINS = ["https://*/*"];
+
+  function refreshHostAccess() {
+    // Thunderbird reports the declared optional origins from both
+    // permissions.contains() and permissions.getAll(), so neither can tell
+    // whether the user actually granted broad https access. Keep the grant
+    // button visible; request() resolves true without a prompt when the
+    // permission is already held, so a second click is harmless.
+    hostAccess.hidden = false;
   }
+
+  grantBtn.addEventListener("click", async () => {
+    // The request must start inside the click gesture: no await before it.
+    let granted = false;
+    try {
+      granted = await api.permissions.request({ origins: HOST_ORIGINS });
+    } catch (_) {
+      granted = false;
+    }
+    if (granted) {
+      hostAccess.hidden = true;
+      showStatus(t("optionSaved"), false);
+    } else {
+      showStatus(t("errorHostPermission"), true);
+    }
+  });
 
   /** Advisory form check; the engine refuses an insecure endpoint at request time. */
   function isValidEndpoint(value) {
@@ -299,6 +312,7 @@
     };
     try {
       await api.runtime.sendMessage({ command: "dt-save-settings", patch });
+      refreshHostAccess();
       if (!isValidEndpoint(patch.ai.baseURL)) showStatus(t("errorInsecureEndpoint"), true);
       else showStatus(t("optionSaved"), false);
     } catch (error) {

@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "No s'ha concedit accés al proveïdor d'IA. Torna a triar el proveïdor i permet l'accés.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "Concedeix accés a la xarxa"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran necessita el teu permís per connectar amb el proveïdor d'IA que has triat."
   }
 }

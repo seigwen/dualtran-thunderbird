@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "Dostop do ponudnika AI ni bil odobren. Znova izberite ponudnika in dovolite dostop.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "Dovoli omrežni dostop"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran potrebuje vaše dovoljenje za dostop do izbranega ponudnika AI."
   }
 }

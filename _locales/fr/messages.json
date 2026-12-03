@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "L'accès au fournisseur d'IA n'a pas été accordé. Choisissez à nouveau le fournisseur et autorisez l'accès.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "Autoriser l'accès réseau"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran a besoin de votre autorisation pour joindre le fournisseur d'IA que vous avez choisi."
   }
 }

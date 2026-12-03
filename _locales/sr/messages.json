@@ -140,5 +140,11 @@
   "errorHostPermission": {
     "message": "Pristup AI provajderu nije odobren. Ponovo izaberite provajdera i dozvolite pristup.",
     "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  },
+  "optionGrantHostAccess": {
+    "message": "Дозволи мрежни приступ"
+  },
+  "optionHostAccessHint": {
+    "message": "DualTran захтева вашу дозволу за приступ изабраном AI провајдеру."
   }
 }

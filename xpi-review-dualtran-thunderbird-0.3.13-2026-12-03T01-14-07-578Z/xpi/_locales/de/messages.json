@@ -1,0 +1,144 @@
+{
+  "extName": {
+    "message": "DualTran - E-Mail-Übersetzung"
+  },
+  "extDescription": {
+    "message": "Zweisprachige E-Mail-Übersetzung (Original und Übersetzung nebeneinander). Google-Engine standardmäßig kostenlos; eigenes KI-Modell verwenden (BYOK)."
+  },
+  "btnTranslate": {
+    "message": "Übersetzen"
+  },
+  "btnShowOriginal": {
+    "message": "Nur Original anzeigen"
+  },
+  "btnComposeTranslate": {
+    "message": "Diese E-Mail übersetzen"
+  },
+  "btnTranslating": {
+    "message": "Wird übersetzt..."
+  },
+  "optionsTitle": {
+    "message": "DualTran-Optionen"
+  },
+  "optionTargetLang": {
+    "message": "Übersetzen nach"
+  },
+  "optionEngine": {
+    "message": "Engine"
+  },
+  "optionEngineGoogle": {
+    "message": "Google (kostenlos, kein Konto erforderlich)"
+  },
+  "optionEngineAi": {
+    "message": "Eigenes KI-Modell (BYOK)"
+  },
+  "optionProvider": {
+    "message": "Anbieter"
+  },
+  "optionApiKey": {
+    "message": "API-Schlüssel (nur lokal gespeichert)"
+  },
+  "optionModel": {
+    "message": "Modell"
+  },
+  "optionBaseUrl": {
+    "message": "Benutzerdefinierte Basis-URL (optional)"
+  },
+  "optionSave": {
+    "message": "Speichern"
+  },
+  "optionSaved": {
+    "message": "Gespeichert."
+  },
+  "errorTranslate": {
+    "message": "Übersetzung fehlgeschlagen: $DETAIL$",
+    "placeholders": {
+      "detail": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionMore": {
+    "message": "mehr",
+    "description": "Divider label before the models.dev providers in the provider dropdown."
+  },
+  "optionCustomModel": {
+    "message": "Benutzerdefiniertes Modell…",
+    "description": "Dropdown option that reveals a free-text model id field."
+  },
+  "optionReasoning": {
+    "message": "Denkaufwand",
+    "description": "How much reasoning effort the AI model should spend on a translation."
+  },
+  "optionReasoningLowest": {
+    "message": "Niedrigste (Standard)",
+    "description": "Use the lowest reasoning level the selected model accepts."
+  },
+  "optionReasoningDefault": {
+    "message": "Anbietervorgabe",
+    "description": "Send no reasoning parameter and let the provider decide."
+  },
+  "optionApiKeyHint": {
+    "message": "Nur lokal in Thunderbird gespeichert; Anfragen gehen direkt an Ihren Anbieter."
+  },
+  "providerPlaceholder": {
+    "message": "Anbieter auswählen",
+    "description": "Disabled first row of the AI provider dropdown until the user picks a provider."
+  },
+  "providerRequiredForModel": {
+    "message": "Zuerst einen Anbieter auswählen",
+    "description": "Model dropdown placeholder while no AI provider has been chosen."
+  },
+  "providerRequiredError": {
+    "message": "Wähle vor dem Übersetzen einen KI-Anbieter in den Einstellungen.",
+    "description": "Returned instead of a translation when the AI engine has no provider selected."
+  },
+  "btnOriginal": {
+    "message": "Original",
+    "description": "Floating + block button group: the 'show original' engine button label"
+  },
+  "errorTranslationWithMessage": {
+    "message": "Übersetzungsfehler: $ERROR_MESSAGE$",
+    "placeholders": {
+      "ERROR_MESSAGE": {
+        "content": "$1",
+        "example": "Network error"
+      }
+    }
+  },
+  "errorAiNoResponse": {
+    "message": "Keine Antwort vom AI-Anbieter. Bitte überprüfen Sie Ihren API-Schlüssel und Modellnamen."
+  },
+  "errorTranslationTimeout": {
+    "message": "Zeitüberschreitung bei der Übersetzungsanfrage"
+  },
+  "errorApiKeyNotFound": {
+    "message": "API-Schlüssel nicht gefunden!"
+  },
+  "errorNoTranslatableText": {
+    "message": "Diese Nachricht enthält keinen übersetzbaren Text."
+  },
+  "optionAppearance": {
+    "message": "Darstellung"
+  },
+  "optionGoogleColor": {
+    "message": "Google-Übersetzungsfarbe"
+  },
+  "optionAiColor": {
+    "message": "KI-Übersetzungsfarbe"
+  },
+  "optionSaveFailed": {
+    "message": "Die Einstellungen konnten nicht gespeichert werden"
+  },
+  "optionAiSection": {
+    "message": "KI-Übersetzung"
+  },
+  "errorInsecureEndpoint": {
+    "message": "Der benutzerdefinierte Endpunkt muss https:// verwenden — reines http, ws und ftp werden abgelehnt, da sie den API-Schlüssel und den Nachrichtentext unverschlüsselt übertragen würden.",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "Der Zugriff auf den KI-Anbieter wurde nicht gewährt. Wähle den Anbieter erneut und erlaube den Zugriff.",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
+  }
+}

@@ -1,0 +1,26 @@
+{
+ "submission": {
+  "xpi": "/root/DualTran-hosts/dualtran-thunderbird/dualtran-thunderbird-0.3.13.xpi",
+  "experiments": false
+ },
+ "kind": "xpi",
+ "flags": {
+  "cache-schema-dir": "/root/DualTran-hosts/dualtran-thunderbird/WEBEXT-LINTER-CACHE/schema",
+  "cache-hash-db-dir": "/root/DualTran-hosts/dualtran-thunderbird/WEBEXT-LINTER-CACHE/mozilla-hash-db",
+  "cache-cdn-lookup-dir": "/root/DualTran-hosts/dualtran-thunderbird/WEBEXT-LINTER-CACHE/cdn-lookup",
+  "cache-npm-registry-dir": "/root/DualTran-hosts/dualtran-thunderbird/WEBEXT-LINTER-CACHE/npm-registry",
+  "cache-sources-dir": "/root/DualTran-hosts/dualtran-thunderbird/WEBEXT-LINTER-CACHE/sources",
+  "cache-experiments-dir": "/root/DualTran-hosts/dualtran-thunderbird/WEBEXT-LINTER-CACHE/experiments"
+ },
+ "folders": {
+  "xpi": "/root/DualTran-hosts/dualtran-thunderbird/xpi-review-dualtran-thunderbird-0.3.13-2026-12-03T01-14-07-578Z/xpi"
+ },
+ "verification": null,
+ "earlyExit": {
+  "checksRun": [
+   "experiment-not-allowed"
+  ],
+  "passed": true
+ },
+ "digest": "56d28ff850d3bf67d0d942e9f5f653359f7eee31f8f0a87016d168cf69d70c3a"
+}
