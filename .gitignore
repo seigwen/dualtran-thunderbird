@@ -11,3 +11,7 @@ e2e-artifacts/
 .hermes/
 aiprobe.mjs
 ui-test/
+
+xpi-review-*/
+sca-review-*/
+WEBEXT-LINTER-CACHE/

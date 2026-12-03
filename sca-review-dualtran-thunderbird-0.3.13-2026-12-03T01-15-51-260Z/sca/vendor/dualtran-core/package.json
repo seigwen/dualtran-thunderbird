@@ -1,9 +1,0 @@
-{
-  "name": "dualtran",
-  "version": "1.0.0",
-  "description": "DualTran cross-host translation engine (vendored source copy for Thunderbird review).",
-  "license": "MPL-2.0",
-  "type": "module",
-  "main": "index.mjs",
-  "exports": "./index.mjs"
-}
