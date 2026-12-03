@@ -132,5 +132,13 @@
   },
   "optionAiSection": {
     "message": "การแปลด้วย AI"
+  },
+  "errorInsecureEndpoint": {
+    "message": "ปลายทางที่กำหนดเองต้องใช้ https:// — http, ws และ ftp แบบธรรมดาจะถูกปฏิเสธ เนื่องจากจะส่งคีย์ API และข้อความโดยไม่เข้ารหัส",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "ไม่ได้รับอนุญาตให้เข้าถึงผู้ให้บริการ AI โปรดเลือกผู้ให้บริการอีกครั้งและอนุญาตการเข้าถึง",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
   }
 }

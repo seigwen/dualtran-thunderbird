@@ -83,4 +83,13 @@ describe("describeAiError", () => {
     expect(result.detail).toContain("HTTP 401");
     expect(result.detail.toLowerCase()).toContain("api key");
   });
+
+  it("maps the endpoint-policy refusal to its own sentence", () => {
+    // The engine refuses plaintext before streamChat; that is a policy, not a
+    // provider failure, so it must not be reported as "no response".
+    const error = Object.assign(new Error("The custom endpoint must use https://"), { code: "INSECURE_ENDPOINT" });
+    const result = describeAiError(error);
+    expect(result.key).toBe("errorInsecureEndpoint");
+    expect(result.detail).toBe("");
+  });
 });

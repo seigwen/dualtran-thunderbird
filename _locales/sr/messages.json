@@ -132,5 +132,13 @@
   },
   "optionAiSection": {
     "message": "AI prevođenje"
+  },
+  "errorInsecureEndpoint": {
+    "message": "Prilagođena krajnja tačka mora koristiti https:// — običan http, ws i ftp su odbijeni jer bi slali API ključ i tekst poruke nešifrovano.",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "Pristup AI provajderu nije odobren. Ponovo izaberite provajdera i dozvolite pristup.",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
   }
 }

@@ -88,7 +88,10 @@ const NULLISH_DETAIL = /^(null|undefined|\[object object\])$/i;
 export function localizeTranslationError(error, i18n) {
   const { key, detail } = describeAiError(error);
   const cleanDetail = detail && !NULLISH_DETAIL.test(detail) ? detail : "";
-  const effectiveKey = cleanDetail ? key : "errorAiNoResponse";
+  // Only the generic "with message" wrapper needs a detail to make sense; a
+  // detail-free key (timeout, insecure endpoint, empty response) must keep its
+  // own sentence instead of degrading to "no response".
+  const effectiveKey = key === "errorTranslationWithMessage" && !cleanDetail ? "errorAiNoResponse" : key;
   const args = cleanDetail ? [cleanDetail] : [];
 
   let localized = "";

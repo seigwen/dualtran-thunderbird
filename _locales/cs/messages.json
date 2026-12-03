@@ -132,5 +132,13 @@
   },
   "optionAiSection": {
     "message": "AI překlad"
+  },
+  "errorInsecureEndpoint": {
+    "message": "Vlastní koncový bod musí používat https:// — prosté http, ws a ftp jsou odmítnuty, protože by odesílaly API klíč a text zprávy nešifrovaně.",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "Přístup k poskytovateli AI nebyl udělen. Zvolte poskytovatele znovu a povolte přístup.",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
   }
 }

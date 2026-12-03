@@ -132,5 +132,13 @@
   },
   "optionAiSection": {
     "message": "Traduzione AI"
+  },
+  "errorInsecureEndpoint": {
+    "message": "L'endpoint personalizzato deve usare https:// — http semplice, ws e ftp vengono rifiutati perché invierebbero la chiave API e il testo del messaggio senza crittografia.",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "L'accesso al provider AI non è stato concesso. Scegli di nuovo il provider e consenti l'accesso.",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
   }
 }

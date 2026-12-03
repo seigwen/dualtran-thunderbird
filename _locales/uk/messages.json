@@ -132,5 +132,13 @@
   },
   "optionAiSection": {
     "message": "AI-переклад"
+  },
+  "errorInsecureEndpoint": {
+    "message": "Власна кінцева точка має використовувати https:// — звичайні http, ws і ftp відхиляються, оскільки вони надсилали б ключ API та текст повідомлення без шифрування.",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "Доступ до постачальника ШІ не надано. Виберіть постачальника ще раз і дозвольте доступ.",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
   }
 }

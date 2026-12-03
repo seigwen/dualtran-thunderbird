@@ -132,5 +132,13 @@
   },
   "optionAiSection": {
     "message": "Traduction IA"
+  },
+  "errorInsecureEndpoint": {
+    "message": "Le point de terminaison personnalisé doit utiliser https:// — http simple, ws et ftp sont refusés car ils enverraient la clé API et le texte du message sans chiffrement.",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "L'accès au fournisseur d'IA n'a pas été accordé. Choisissez à nouveau le fournisseur et autorisez l'accès.",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
   }
 }

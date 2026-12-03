@@ -132,5 +132,13 @@
   },
   "optionAiSection": {
     "message": "Μετάφραση AI"
+  },
+  "errorInsecureEndpoint": {
+    "message": "Το προσαρμοσμένο endpoint πρέπει να χρησιμοποιεί https:// — τα απλά http, ws και ftp απορρίπτονται επειδή θα έστελναν το κλειδί API και το κείμενο του μηνύματος χωρίς κρυπτογράφηση.",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "Δεν παραχωρήθηκε πρόσβαση στον πάροχο AI. Επιλέξτε ξανά τον πάροχο και επιτρέψτε την πρόσβαση.",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
   }
 }

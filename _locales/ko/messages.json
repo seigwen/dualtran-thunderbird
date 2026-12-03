@@ -132,5 +132,13 @@
   },
   "optionAiSection": {
     "message": "AI 번역"
+  },
+  "errorInsecureEndpoint": {
+    "message": "사용자 지정 엔드포인트는 https://를 사용해야 합니다. http, ws, ftp는 API 키와 메시지 텍스트를 암호화하지 않고 전송하므로 거부됩니다.",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "AI 제공자에 대한 접근이 허용되지 않았습니다. 제공자를 다시 선택하고 접근을 허용하세요.",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
   }
 }

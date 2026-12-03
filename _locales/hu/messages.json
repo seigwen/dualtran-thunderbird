@@ -132,5 +132,13 @@
   },
   "optionAiSection": {
     "message": "AI fordítás"
+  },
+  "errorInsecureEndpoint": {
+    "message": "Az egyéni végpontnak https:// címet kell használnia — a sima http, ws és ftp nem engedélyezett, mert titkosítatlanul küldené az API-kulcsot és az üzenet szövegét.",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "Az AI-szolgáltatóhoz való hozzáférés nem lett engedélyezve. Válaszd ki újra a szolgáltatót, és engedélyezd a hozzáférést.",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
   }
 }

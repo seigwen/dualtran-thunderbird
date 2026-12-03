@@ -65,6 +65,52 @@ describe("createEngine", () => {
     await expect(engine.translateBatch(["Hola"])).rejects.toThrow(/no API key/i);
   });
 
+  it("refuses a plaintext custom endpoint before any request is made", async () => {
+    // ATN review: the API key and message text must never travel over http/ws.
+    // The refusal has to happen before streamChat, not after a failed fetch.
+    let calls = 0;
+    const core = stubCore({
+      streamChat: async ({ onChunk }) => {
+        calls += 1;
+        onChunk("leak");
+        return { totalChunks: 1, streamError: null };
+      },
+    });
+    for (const baseURL of [
+      "http://api.example.com/v1",
+      "http://localhost:11434/v1",
+      "http://127.0.0.1:11434/v1",
+      "ws://api.example.com/v1",
+      "ftp://api.example.com/v1",
+      "api.example.com/v1",
+    ]) {
+      const engine = createEngine({
+        core,
+        config: { ...baseConfig, defaultEngine: "ai", ai: { ...baseConfig.ai, baseURL } },
+      });
+      await expect(engine.translateBatch(["Hola"])).rejects.toMatchObject({ code: "INSECURE_ENDPOINT" });
+    }
+    expect(calls).toBe(0);
+  });
+
+  it("still allows an https custom endpoint", async () => {
+    let seen = "";
+    const core = stubCore({
+      streamChat: async ({ extra, onChunk }) => {
+        seen = extra && extra.baseURL;
+        onChunk("Bonjour");
+        return { totalChunks: 1, streamError: null };
+      },
+    });
+    const engine = createEngine({
+      core,
+      config: { ...baseConfig, defaultEngine: "ai", ai: { ...baseConfig.ai, baseURL: "https://api.example.com/v1" } },
+    });
+    const res = await engine.translateBatch(["Hola"]);
+    expect(res.translations).toEqual(["Bonjour"]);
+    expect(seen).toBe("https://api.example.com/v1");
+  });
+
   it("surfaces a formatted error when the AI stream fails", async () => {
     const core = stubCore({
       streamChat: async () => ({ totalChunks: 0, streamError: new Error("boom") }),

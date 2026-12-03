@@ -132,5 +132,13 @@
   },
   "optionAiSection": {
     "message": "AI-oversettelse"
+  },
+  "errorInsecureEndpoint": {
+    "message": "Det egendefinerte endepunktet må bruke https:// – vanlig http, ws og ftp avvises fordi de ville sendt API-nøkkelen og meldingsteksten ukryptert.",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "Tilgang til AI-leverandøren ble ikke gitt. Velg leverandøren på nytt og tillat tilgang.",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
   }
 }

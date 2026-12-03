@@ -40,6 +40,11 @@ const NETWORK_RE = /fetch failed|network|ENOTFOUND|ECONNREFUSED|ECONNRESET|ETIME
  *   `detail` is appended by the caller (empty when the key alone says it all).
  */
 export function describeAiError(err) {
+  // The endpoint policy refuses plaintext before any request is made; the
+  // sentence is a policy, not a network failure, so it gets its own key.
+  if (err && typeof err === "object" && err.code === "INSECURE_ENDPOINT") {
+    return { key: "errorInsecureEndpoint", detail: "" };
+  }
   const status = extractStatus(err);
   const message = extractMessage(err);
 

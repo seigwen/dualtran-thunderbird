@@ -213,6 +213,12 @@
       return;
     }
     lastProvider = providerSel.value;
+    // BYOK talks to arbitrary https hosts, so the manifest only asks for the
+    // provider origin on demand. This runs inside the user's change gesture,
+    // which is what permissions.request requires.
+    ensureProviderAccess().then((granted) => {
+      if (!granted) showStatus(t("errorHostPermission"), true);
+    });
     renderEndpointPlaceholder();
     syncEndpoint();
     renderModels("");
@@ -243,6 +249,33 @@
     showStatus.timer = setTimeout(() => (el.textContent = ""), 2500);
   }
 
+  /**
+   * Ask for the optional https host grant. Only call from a user gesture:
+   * Firefox rejects permissions.request outside one. The manifest keeps
+   * Google + models.dev static and leaves every BYOK provider to this grant.
+   */
+  async function ensureProviderAccess() {
+    if (!api.permissions || typeof api.permissions.request !== "function") return true;
+    const origins = ["https://*/*"];
+    try {
+      if (await api.permissions.contains({ origins })) return true;
+      return await api.permissions.request({ origins });
+    } catch (_) {
+      return false;
+    }
+  }
+
+  /** Advisory form check; the engine refuses an insecure endpoint at request time. */
+  function isValidEndpoint(value) {
+    const raw = String(value || "").trim();
+    if (!raw) return true;
+    try {
+      return new URL(raw).protocol === "https:";
+    } catch (_) {
+      return false;
+    }
+  }
+
   async function saveSettings() {
     if (saving) {
       // A save is in flight; run once more when it finishes so the last edit wins.
@@ -266,7 +299,8 @@
     };
     try {
       await api.runtime.sendMessage({ command: "dt-save-settings", patch });
-      showStatus(t("optionSaved"), false);
+      if (!isValidEndpoint(patch.ai.baseURL)) showStatus(t("errorInsecureEndpoint"), true);
+      else showStatus(t("optionSaved"), false);
     } catch (error) {
       showStatus(t("optionSaveFailed"), true);
     } finally {

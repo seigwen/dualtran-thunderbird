@@ -132,5 +132,13 @@
   },
   "optionAiSection": {
     "message": "AI تەرجىمە"
+  },
+  "errorInsecureEndpoint": {
+    "message": "ئىختىيارىي ئاخىر نۇقتا https:// نى ئىشلىتىشى كېرەك — ئاددىي http، ws ۋە ftp رەت قىلىنىدۇ، چۈنكى ئۇلار API ئاچقۇچى ۋە ئۇچۇر تېكىستىنى شىفىرلانمىغان ھالدا يوللايدۇ.",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "AI تەمىنلىگۈچىگە كىرىش ھوقۇقى بېرىلمىدى. تەمىنلىگۈچىنى قايتا تاللاپ، كىرىش ھوقۇقىنى بېرىڭ.",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
   }
 }

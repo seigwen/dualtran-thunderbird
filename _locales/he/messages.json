@@ -132,5 +132,13 @@
   },
   "optionAiSection": {
     "message": "תרגום AI"
+  },
+  "errorInsecureEndpoint": {
+    "message": "נקודת הקצה המותאמת אישית חייבת להשתמש ב-https:// — http רגיל, ws ו-ftp נדחים מכיוון שהם ישלחו את מפתח ה-API ואת טקסט ההודעה ללא הצפנה.",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "הגישה לספק ה-AI לא אושרה. בחר שוב את הספק ואשר גישה.",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
   }
 }

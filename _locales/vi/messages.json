@@ -132,5 +132,13 @@
   },
   "optionAiSection": {
     "message": "Dịch bằng AI"
+  },
+  "errorInsecureEndpoint": {
+    "message": "Endpoint tùy chỉnh phải sử dụng https:// — http thường, ws và ftp bị từ chối vì chúng sẽ gửi khóa API và nội dung tin nhắn không được mã hóa.",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "Quyền truy cập vào nhà cung cấp AI chưa được cấp. Hãy chọn lại nhà cung cấp và cho phép truy cập.",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
   }
 }

@@ -16,11 +16,14 @@ describe("manifest guards", () => {
   });
 
   it("uses an exact, reviewed permission set", () => {
+    // ATN review (0.3.12): messagesRead was never used, and <all_urls> was a
+    // broad install-time grant. Static grants are now only the hosts every
+    // install talks to; BYOK providers are optional and requested on demand.
     expect([...manifest.permissions].sort()).toEqual([
-      "<all_urls>",
       "compose",
+      "https://models.dev/*",
+      "https://translate.googleapis.com/*",
       "messagesModify",
-      "messagesRead",
       "storage",
     ]);
     // MV2 has no host_permissions key: host grants live in permissions.
@@ -28,16 +31,18 @@ describe("manifest guards", () => {
     // scripting.* only exists in MV3; the MV2 host registers via
     // messageDisplayScripts / composeScripts instead.
     expect(manifest.permissions).not.toContain("scripting");
+    expect(manifest.permissions).not.toContain("messagesRead");
+    expect(manifest.permissions).not.toContain("<all_urls>");
   });
 
-  it("can reach any AI provider endpoint (BYOK)", () => {
-    // MV3 blocks fetch() to hosts the manifest did not grant. With only the
-    // Google endpoint listed, the AI engine fails with the browser's generic
-    // "NetworkError when attempting to fetch resource." while Google keeps
-    // working - the exact split users report. BYOK means arbitrary providers
-    // plus user-supplied base URLs, so the host set cannot be enumerated and
-    // has to be all_urls.
-    expect(manifest.permissions).toContain("<all_urls>");
+  it("asks for AI provider hosts on demand, not at install", () => {
+    // The reviewer's rule: broad access needed only because BYOK endpoints are
+    // arbitrary must live in optional permissions. The options page requests
+    // the grant inside a user gesture when a provider is chosen.
+    expect(manifest.optional_permissions).toEqual(["https://*/*"]);
+    const options = fs.readFileSync(path.join(ROOT, "src/options/options.js"), "utf8");
+    expect(options).toContain("permissions.request");
+    expect(options).toContain("https://*/*");
   });
 
   it("runs a persistent background page", () => {

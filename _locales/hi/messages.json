@@ -132,5 +132,13 @@
   },
   "optionAiSection": {
     "message": "AI अनुवाद"
+  },
+  "errorInsecureEndpoint": {
+    "message": "कस्टम एंडपॉइंट में https:// होना चाहिए — सादा http, ws और ftp अस्वीकार किए जाते हैं क्योंकि वे API कुंजी और संदेश पाठ को बिना एन्क्रिप्शन के भेजेंगे।",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "AI प्रदाता तक पहुँच नहीं दी गई। प्रदाता को फिर से चुनें और पहुँच की अनुमति दें।",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
   }
 }

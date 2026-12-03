@@ -132,5 +132,13 @@
   },
   "optionAiSection": {
     "message": "AI-käännös"
+  },
+  "errorInsecureEndpoint": {
+    "message": "Mukautetun päätepisteen on käytettävä https://-protokollaa — pelkkä http, ws ja ftp hylätään, koska ne lähettäisivät API-avaimen ja viestin tekstin salaamattomina.",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "AI-palveluntarjoajaan ei myönnetty pääsyä. Valitse palveluntarjoaja uudelleen ja salli pääsy.",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
   }
 }

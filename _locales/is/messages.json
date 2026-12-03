@@ -132,5 +132,13 @@
   },
   "optionAiSection": {
     "message": "AI þýðing"
+  },
+  "errorInsecureEndpoint": {
+    "message": "Sérsniðinn endapunktur verður að nota https:// — venjulegt http, ws og ftp eru hafnað því þau myndu senda API-lykilinn og skilaboðatextann ódulkóðuð.",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "Aðgangur að AI-veitandanum var ekki veittur. Veldu veitandann aftur og leyfðu aðgang.",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
   }
 }

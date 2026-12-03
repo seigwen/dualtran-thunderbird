@@ -5,6 +5,7 @@
  * core.streamChat. Fully dependency-injected so tests run against a stub
  * core with no network.
  */
+import { isSecureEndpoint, INSECURE_ENDPOINT_CODE, INSECURE_ENDPOINT_MESSAGE } from "./shared/endpoint.mjs";
 
 /**
  * @param {object} args
@@ -94,6 +95,15 @@ export function createEngine({ core, config, fetchImpl = null }) {
       throw new Error(
         "AI engine selected but no API key configured - open the DualTran options page (or set a provider key) first."
       );
+    }
+    // ATN review: the API key and the message text must never travel over a
+    // plaintext channel. Refuse at the request boundary, before streamChat can
+    // dial anything — the stored value may come from an older build or the
+    // options DevTools console, not only from the form.
+    if (!isSecureEndpoint(baseURL)) {
+      const error = new Error(INSECURE_ENDPOINT_MESSAGE);
+      error.code = INSECURE_ENDPOINT_CODE;
+      throw error;
     }
     const catalog = config.getCatalog ? await config.getCatalog() : null;
     const declared = (catalog && catalog.reasoning && catalog.reasoning[provider] && catalog.reasoning[provider][model]) || [];

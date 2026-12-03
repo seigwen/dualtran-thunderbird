@@ -131,5 +131,11 @@
   },
   "optionAiSection": {
     "message": "AI 翻译设置"
+  },
+  "errorInsecureEndpoint": {
+    "message": "自定义接口必须使用 https:// —— 明文 http、ws 和 ftp 均会被拒绝，以免 API 密钥和邮件正文以明文发送。"
+  },
+  "errorHostPermission": {
+    "message": "未获得访问 AI 服务商主机的权限。请重新选择一次服务商并允许访问。"
   }
 }

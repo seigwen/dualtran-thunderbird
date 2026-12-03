@@ -132,5 +132,13 @@
   },
   "optionAiSection": {
     "message": "AI tulkošana"
+  },
+  "errorInsecureEndpoint": {
+    "message": "Pielāgotajam galapunktam jāizmanto https:// — vienkāršs http, ws un ftp tiek noraidīti, jo tie nosūtītu API atslēgu un ziņojuma tekstu nešifrētā veidā.",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "Piekļuve AI pakalpojumu sniedzējam netika piešķirta. Izvēlieties pakalpojumu sniedzēju vēlreiz un atļaujiet piekļuvi.",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
   }
 }

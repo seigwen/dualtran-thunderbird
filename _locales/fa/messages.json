@@ -132,5 +132,13 @@
   },
   "optionAiSection": {
     "message": "ترجمه هوش مصنوعی"
+  },
+  "errorInsecureEndpoint": {
+    "message": "نقطه پایانی سفارشی باید از https:// استفاده کند — http ساده، ws و ftp رد می‌شوند زیرا کلید API و متن پیام را بدون رمزنگاری ارسال می‌کنند.",
+    "description": "Shown when the user-entered AI base URL is not https (Thunderbird store requires TLS for credentials)."
+  },
+  "errorHostPermission": {
+    "message": "دسترسی به ارائه‌دهنده هوش مصنوعی اعطا نشد. دوباره ارائه‌دهنده را انتخاب کنید و اجازه دسترسی بدهید.",
+    "description": "Shown when the optional host permission prompt is denied; without it the background cannot reach the AI endpoint."
   }
 }

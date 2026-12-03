@@ -128,5 +128,11 @@
   },
   "optionAiSection": {
     "message": "AI 翻譯設定"
+  },
+  "errorInsecureEndpoint": {
+    "message": "自訂介面必須使用 https:// —— 明文 http、ws 和 ftp 均會被拒絕，以免 API 金鑰和郵件內容以明文傳送。"
+  },
+  "errorHostPermission": {
+    "message": "未取得存取 AI 服務商主機的權限。請重新選擇一次服務商並允許存取。"
   }
 }
