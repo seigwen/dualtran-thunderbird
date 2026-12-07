@@ -13,17 +13,42 @@
        100% resolves to 0 and the entire form collapses - the panel renders empty
        even though the DOM is fine. `min-height` keeps the natural content height
        while still filling a tall frame. */
-    html { height: auto; min-height: 100vh; overflow-y: auto; }
+    :root {
+      color-scheme: light dark;
+      --dt-bg: #ffffff;
+      --dt-fg: #15141a;
+      --dt-muted: #5b5b66;
+      --dt-border: #cfcfd8;
+      --dt-field-bg: #ffffff;
+      --dt-field-fg: #15141a;
+      --dt-button-bg: #e7e7ed;
+      --dt-button-fg: #15141a;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --dt-bg: #1c1b22;
+        --dt-fg: #fbfbfe;
+        --dt-muted: #b1b1b9;
+        --dt-border: #52525e;
+        --dt-field-bg: #2b2a33;
+        --dt-field-fg: #fbfbfe;
+        --dt-button-bg: #3a3944;
+        --dt-button-fg: #fbfbfe;
+      }
+    }
+    html { height: auto; min-height: 100vh; overflow-y: auto; background: var(--dt-bg); color: var(--dt-fg); }
     body { font: 14px/1.6 system-ui, sans-serif; margin: 16px; min-width: 340px;
-           min-height: 100vh; box-sizing: border-box; }
+           min-height: 100vh; box-sizing: border-box; background: var(--dt-bg); color: var(--dt-fg); }
     h1 { font-size: 16px; margin: 0 0 12px; }
     label { display: block; margin: 10px 0 2px; font-weight: 600; }
-    input[type="text"], select { width: 100%; box-sizing: border-box; padding: 4px 6px; }
-    fieldset { border: 1px solid #ccc; border-radius: 6px; margin: 12px 0; padding: 4px 12px 12px; }
+    input[type="text"], input[type="password"], select { width: 100%; box-sizing: border-box; padding: 4px 6px;
+           color: var(--dt-field-fg); background: var(--dt-field-bg); border: 1px solid var(--dt-border); border-radius: 4px; }
+    fieldset { border: 1px solid var(--dt-border); border-radius: 6px; margin: 12px 0; padding: 4px 12px 12px; }
     #ai-fields[hidden] { display: none; }
-    button { margin-top: 12px; padding: 6px 16px; }
-    .muted { color: #666; font-size: 12px; }
-    input[type="color"] { width: 64px; height: 28px; padding: 0 2px; }
+    button { margin-top: 12px; padding: 6px 16px; color: var(--dt-button-fg); background: var(--dt-button-bg); border: 1px solid var(--dt-border); border-radius: 4px; cursor: pointer; }
+    button:hover { border-color: #0a84ff; }
+    .muted { color: var(--dt-muted); font-size: 12px; }
+    input[type="color"] { width: 64px; height: 28px; padding: 0 2px; background: var(--dt-field-bg); border: 1px solid var(--dt-border); border-radius: 4px; }
     #ai-fields { margin-top: 26px; }
     #appearance label { margin-top: 8px; }
   </style>

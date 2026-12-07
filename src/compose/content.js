@@ -30,7 +30,12 @@ import { requestViaStorage } from "../shared/requestChannel.mjs";
   // applies on the next mount without a rebuild.
   style.textContent =
     ".dt-translation{margin:2px 0 8px;padding:0;white-space:pre-wrap;color:var(--dt-google-color,#1d4ed8)}" +
-    ".dt-translation[data-engine='ai']{color:var(--dt-ai-color,#7c3aed)}";
+    ".dt-translation[data-engine='ai']{color:var(--dt-ai-color,#7c3aed)}" +
+    // Dark mail themes: lift the (default or user-picked) text colour toward white so a
+    // deep blue/violet stays legible on #1c1b22. color-mix is available in TB 128+.
+    "@media (prefers-color-scheme:dark){" +
+    ".dt-translation{color:color-mix(in srgb,var(--dt-google-color,#1d4ed8) 40%,#fff)}" +
+    ".dt-translation[data-engine='ai']{color:color-mix(in srgb,var(--dt-ai-color,#7c3aed) 40%,#fff)}}";
   document.documentElement.appendChild(style);
 
   function mount() {
