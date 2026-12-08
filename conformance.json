@@ -6,7 +6,7 @@
   "static": {
     "files": [
       "src/options/options.js",
-      "src/options/options.html"
+      "src/options/settings.html"
     ],
     "patterns": [
       "providerSeparator",

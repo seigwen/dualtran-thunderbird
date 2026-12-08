@@ -1,6 +1,6 @@
 /**
  * Conformance: the options page is loaded exactly as the extension ships it
- * (src/options/options.html + catalog.js + languages.js + options.js) into
+ * (src/options/settings.html + catalog.js + languages.js + options.js) into
  * jsdom, against a stubbed `browser` host and the recorded models.dev sample.
  *
  * Nothing here re-implements the product logic: every value in the payload is
@@ -46,7 +46,10 @@ function tick() {
 
 /** Every <script src> the page actually asks for, resolved inside src/options. */
 function pageScripts(html) {
-  return [...html.matchAll(/<script[^>]*\bsrc="([^"]+)"/g)].map((match) => match[1]);
+  // The page appends a `?v=` cache-buster (a new page filename plus a versioned
+  // script URL is the only reliable way to bypass the host's resource cache after
+  // an upgrade). The loader only cares about the file the URL resolves to.
+  return [...html.matchAll(/<script[^>]*\bsrc="([^"]+)"/g)].map((match) => match[1].split("?")[0]);
 }
 
 function messageTable() {
@@ -63,9 +66,9 @@ function messageTable() {
  * drives. The script order is the one the real page declares.
  */
 async function bootOptions({ settings = {}, catalog = MODELS_DEV_SAMPLE } = {}) {
-  const html = fs.readFileSync(path.join(OPTIONS_DIR, "options.html"), "utf8");
+  const html = fs.readFileSync(path.join(OPTIONS_DIR, "settings.html"), "utf8");
   const dom = new JSDOM(html, {
-    url: "https://options.test/options.html",
+    url: "https://options.test/settings.html",
     runScripts: "outside-only",
     pretendToBeVisual: true,
   });
@@ -108,7 +111,7 @@ async function bootOptions({ settings = {}, catalog = MODELS_DEV_SAMPLE } = {}) 
   for (const src of pageScripts(html)) {
     const file = path.join(OPTIONS_DIR, src);
     if (!fs.existsSync(file)) {
-      errors.push(new Error(`options.html loads a missing script: ${src}`));
+      errors.push(new Error(`settings.html loads a missing script: ${src}`));
       continue;
     }
     try {
@@ -435,7 +438,7 @@ describe("options page conformance", () => {
   it("loads the options page without errors and in the declared script order", async () => {
     const ui = await bootOptions();
     expect(ui.errors.map(String)).toEqual([]);
-    expect(pageScripts(fs.readFileSync(path.join(OPTIONS_DIR, "options.html"), "utf8"))).toEqual(SCRIPT_ORDER);
+    expect(pageScripts(fs.readFileSync(path.join(OPTIONS_DIR, "settings.html"), "utf8"))).toEqual(SCRIPT_ORDER);
     ui.window.close?.();
   });
 
@@ -599,7 +602,7 @@ describe("options page conformance", () => {
     // auto/zero height; `height: 100%` then resolves to 0 and the whole form
     // collapses into an apparently empty panel. Scroll belongs on `html`, and the
     // box height must be a minimum, not a fixed value.
-    const html = fs.readFileSync(path.join(OPTIONS_DIR, "options.html"), "utf8");
+    const html = fs.readFileSync(path.join(OPTIONS_DIR, "settings.html"), "utf8");
     const style = html.slice(html.indexOf("<style>"), html.indexOf("</style>"));
     expect(style).not.toMatch(/html\s*,\s*body\s*\{[^}]*height:\s*100%/);
     expect(style).not.toMatch(/body\s*\{[^}]*[^-]height:\s*100%/);

@@ -1,7 +1,7 @@
-# Source-code submission — DualTran for Thunderbird 0.3.23
+# Source-code submission — DualTran for Thunderbird 0.3.24
 
 This archive accompanies the listed add-on **DualTran - Email Translation**
-(version 0.3.23) submitted to addons.thunderbird.net. It contains the complete,
+(version 0.3.24) submitted to addons.thunderbird.net. It contains the complete,
 unminified source of the add-on — including the previously external
 `dualtran` translation core, now vendored as a local package — plus everything
 needed to reproduce the submitted package.
@@ -9,14 +9,14 @@ needed to reproduce the submitted package.
 ## Source of record
 
 - Repository: https://github.com/seigwen/dualtran-thunderbird
-- Tag: `v0.3.23` (this archive is `git archive v0.3.23`)
+- Tag: `v0.3.24` (this archive is `git archive v0.3.24`)
 - The extension's public catalogue is built from `_locales/**` (38 locales,
   42 keys each).
 
 ## What was submitted
 
 The submitted package is the **content of `dist/`** after `npm run build`
-(files at the archive root, no top-level folder). The 94 entries include:
+(files at the archive root, no top-level folder). The 93 entries include:
 
 | File | Role |
 |---|---|
@@ -24,7 +24,7 @@ The submitted package is the **content of `dist/`** after `npm run build`
 | `background.js` | persistent background page: script registration, message routing, translation engine (minified build output) |
 | `messageDisplay/content.js` | reading-pane content script |
 | `compose/content.js` | compose-window content script |
-| `options/settings.html`, `options/options.js`, `options/catalog.js`, `options/languages.js` | settings page (`options/options.html` is kept as a compatibility alias) |
+| `options/settings.html`, `options/options.js`, `options/catalog.js`, `options/languages.js` | settings page |
 | `_locales/<38 codes>/messages.json` | UI strings |
 | `icons/16|32|64|128.png` | icons |
 
@@ -63,16 +63,16 @@ Other build-time dependencies come from npm per `package-lock.json`:
 npm ci
 npm run build
 npm run verify            # tests + rebuild + dist guards + i18n + e2e + conformance
-cd dist && zip -r ../dualtran-thunderbird-0.3.23.zip .
+cd dist && zip -r ../dualtran-thunderbird-0.3.24.zip .
 ```
 
 Notes:
 
 - Do **not** set `DT_SMOKE` / `DT_PROBE`; both are test-only build switches and
   default to off.
-- `npm run verify` in 0.3.23: 324 unit/integration tests, dist artifact guards,
-  `[locale-kit] 37 locales complete (42 keys each)`, `8/8` e2e scenarios, host
-  conformance `PASS dualtran-thunderbird: 44 languages, 14 providers,
+- `npm run verify` in 0.3.24: 164 unit/integration tests (14 files), dist artifact
+  guards, `[locale-kit] 37 locales complete (42 keys each)`, `8/8` e2e scenarios,
+  host conformance `PASS dualtran-thunderbird: 44 languages, 14 providers,
   38 locales (spec 2.1.0)`.
 
 ### What the build script does (`scripts/build.mjs`)
@@ -88,6 +88,19 @@ Notes:
    the shared dual-span DOM logic from `src/shared/dualSpan.mjs`.
 3. **Static copies** — `manifest.json`, `src/options/`, `_locales/`, `icons/`
    are copied into `dist/` unchanged.
+
+## Changes in 0.3.24 (ATN review response)
+
+1. **Unused compatibility alias removed.** `options/options.html` is no longer
+   packaged. `options/settings.html` is the only settings page and the only
+   `options_ui.page`. The alias was kept in 0.3.23 so a profile that still held
+   the old URL in `extensions.json` could open settings; ATN rejected 0.3.23
+   because the unreferenced file looks unused (`[XPI] options/options.html`).
+   The page itself is unchanged, and `tests/dist/guards.mjs` now fails the build
+   if `options/options.html` ever reappears in `dist/`.
+2. **Dark-theme support.** The options page follows `prefers-color-scheme`, and
+   translated blocks lift their blue/violet toward white on dark mail themes so
+   they stay legible on Thunderbird's `#1c1b22` background.
 
 ## Changes in 0.3.23 (ATN review response)
 
@@ -109,13 +122,14 @@ Notes:
    gesture Thunderbird honours for this prompt), and the button disappears once
    the grant resolves. The page was renamed to `options/settings.html` so an
    upgraded profile cannot keep serving the pre-0.3.13 page from the host cache.
+   (0.3.24 drops the `options/options.html` alias that 0.3.23 still shipped.)
 
 ## Reproducibility checks
 
 - sha256 of the build artifacts as they appear in the submitted package:
   - `background.js` → `ec66938b945d719f0fbc3c25851cfbf12c2b6c1b50743c05832b3c25b66b282c`
-  - `messageDisplay/content.js` → `952eb5540b3c116305c9ebe080b80da9566a6cbec96ba63a957a4e99e10e8079`
-  - `compose/content.js` → `3de35bdb3f0eb2dce29ccf294a6f04bd75feb35be7616d1256b2891a520f9345`
+  - `messageDisplay/content.js` → `8b41a1a7db8aeabdfdbb950e805870c2501c17f5dff8666d7cfd08355094d642`
+  - `compose/content.js` → `19c27c8798dfc353aa350e2106ae1ef84c1a4cb79fc4c774caa7db81d4eb4601`
 - CI runs `npm run verify` on every push:
   https://github.com/seigwen/dualtran-thunderbird/actions
 

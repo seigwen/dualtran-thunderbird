@@ -4,13 +4,12 @@ import { describe, expect, it } from "vitest";
 const read = (rel) => readFileSync(new URL(rel, import.meta.url), "utf8");
 
 describe("dark theme support", () => {
-  it("options pages follow the Thunderbird color scheme", () => {
-    for (const rel of ["../src/options/settings.html", "../src/options/options.html"]) {
-      const html = read(rel);
-      expect(html, rel).toContain("prefers-color-scheme: dark");
-      expect(html, rel).toContain("--dt-field-bg");
-      expect(html, rel).toContain("color-scheme: light dark");
-    }
+  it("options page follows the Thunderbird color scheme", () => {
+    const rel = "../src/options/settings.html";
+    const html = read(rel);
+    expect(html, rel).toContain("prefers-color-scheme: dark");
+    expect(html, rel).toContain("--dt-field-bg");
+    expect(html, rel).toContain("color-scheme: light dark");
   });
 
   it("translated text is lifted toward white on a dark mail theme", () => {

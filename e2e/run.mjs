@@ -156,7 +156,7 @@ async function startServer() {
       res.end(COMPOSE_PAGE);
       return;
     }
-    const file = path.join(DIST, url.pathname === "/" ? "options/options.html" : url.pathname);
+    const file = path.join(DIST, url.pathname === "/" ? "options/settings.html" : url.pathname);
     if (!file.startsWith(DIST) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) {
       res.writeHead(404).end("not found");
       return;
@@ -185,7 +185,7 @@ async function openOptions(browser, origin, sendScript = DEFAULT_SEND, locale = 
   const page = await context.newPage();
   const logs = [];
   page.on("pageerror", (error) => logs.push(error.message));
-  await page.goto(`${origin}/options/options.html`);
+  await page.goto(`${origin}/options/settings.html`);
   await page.waitForFunction(() => document.querySelectorAll("#provider option").length > 0);
   return { page, context, logs };
 }

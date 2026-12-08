@@ -30,12 +30,19 @@ for (const rel of ["messageDisplay/content.js", "compose/content.js"]) {
 
 for (const rel of [
   "manifest.json",
-  "options/options.html",
+  "options/settings.html",
   "options/options.js",
   "_locales/en/messages.json",
   "_locales/zh_CN/messages.json",
   "icons/128.png",
 ]) must(rel);
+
+// 0.3.24: options/options.html was a compatibility alias that added nothing the
+// manifest points at. ATN rejected 0.3.23 for shipping it as an unused file, so
+// it must never come back into the package.
+if (fs.existsSync(path.join(DIST, "options/options.html"))) {
+  fail("options/options.html must not ship (ATN unused-file rejection, 0.3.23)");
+}
 ok("static tree copied");
 
 console.log("[guards] all checks passed");
