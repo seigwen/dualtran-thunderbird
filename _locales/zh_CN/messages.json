@@ -143,5 +143,9 @@
   },
   "optionHostAccessHint": {
     "message": "DualTran 需要你的授权才能连接所选的 AI 服务商。"
-  }
+  },
+  "btnFeedback": { "message": "反馈问题" },
+  "feedbackIntro": { "message": "发现问题？打开已自动填入版本与系统信息的 GitHub issue，或直接发邮件给我们。" },
+  "feedbackOpenIssue": { "message": "打开 GitHub issue" },
+  "feedbackSendEmail": { "message": "发送邮件" }
 }

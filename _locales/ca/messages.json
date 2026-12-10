@@ -146,5 +146,9 @@
   },
   "optionHostAccessHint": {
     "message": "DualTran necessita el teu permís per connectar amb el proveïdor d'IA que has triat."
-  }
+  },
+  "btnFeedback": { "message": "Informa d'un problema" },
+  "feedbackIntro": { "message": "Has trobat un error? Obre una incidència a GitHub amb la teva versió i sistema ja emplenats, o envia'ns un correu electrònic" },
+  "feedbackOpenIssue": { "message": "Obre una incidència a GitHub" },
+  "feedbackSendEmail": { "message": "Envia un correu electrònic" }
 }

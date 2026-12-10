@@ -146,5 +146,9 @@
   },
   "optionHostAccessHint": {
     "message": "DualTran het jou toestemming nodig om by die KI-verskaffer van jou keuse uit te kom."
-  }
+  },
+  "btnFeedback": { "message": "Rapporteer 'n probleem" },
+  "feedbackIntro": { "message": "Fout gevind? Open 'n GitHub-kwessie met jou weergawe en stelsel reeds ingevul — of stuur eerder vir ons 'n e-pos" },
+  "feedbackOpenIssue": { "message": "Maak 'n GitHub-kwessie oop" },
+  "feedbackSendEmail": { "message": "Stuur 'n e-pos" }
 }

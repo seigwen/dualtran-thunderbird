@@ -146,5 +146,9 @@
   },
   "optionHostAccessHint": {
     "message": "DualTran تاللىغان AI مۇلازىمېتىرىغا ئۇلىنىش ئۈچۈن رۇخسىتىڭىزگە ئېھتىياجلانيدۇ."
-  }
+  },
+  "btnFeedback": { "message": "بىر مەسىلىنى دوكلات قىلىڭ" },
+  "feedbackIntro": { "message": "خاتالىق بايقىدىڭىزمۇ؟ GitHub تە نەشرىڭىز ۋە سىستېمىڭىز تولدۇرۇلغان ھالدا مەسىلە ئېچىڭ — ياكى بىزگە ئېلخەت ئەۋەتسىڭىزمۇ بولىدۇ." },
+  "feedbackOpenIssue": { "message": "GitHub مەسىلىسى ئېچىش" },
+  "feedbackSendEmail": { "message": "ئېلخەت ئەۋەتىش" }
 }

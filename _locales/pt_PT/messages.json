@@ -146,5 +146,9 @@
   },
   "optionHostAccessHint": {
     "message": "O DualTran precisa da sua permissão para contactar o fornecedor de IA que escolheu."
-  }
+  },
+  "btnFeedback": { "message": "Reportar um problema" },
+  "feedbackIntro": { "message": "Encontrou um erro? Abra um problema no GitHub com a sua versão e sistema já preenchidos — ou envie-nos um email" },
+  "feedbackOpenIssue": { "message": "Abrir um problema no GitHub" },
+  "feedbackSendEmail": { "message": "Enviar um email" }
 }

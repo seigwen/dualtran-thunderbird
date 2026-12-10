@@ -94,10 +94,18 @@
     <input type="color" id="aiTranslatedColor" />
   </fieldset>
 
+  <fieldset id="feedback">
+    <legend data-i18n="btnFeedback">Report a problem</legend>
+    <p class="muted" data-i18n="feedbackIntro">Found a bug? Open a GitHub issue with your version and system already filled in — or email us instead.</p>
+    <button type="button" id="feedbackIssue" data-i18n="feedbackOpenIssue">Open a GitHub issue</button>
+    <button type="button" id="feedbackEmail">seigwen@gmail.com</button>
+  </fieldset>
+
   <span id="status" class="muted" role="status" aria-live="polite"></span>
 
   <script src="catalog.js?v=321"></script>
   <script src="languages.js?v=321"></script>
+  <script src="feedback.js?v=1"></script>
   <script src="options.js?v=321"></script>
 </body>
 </html>

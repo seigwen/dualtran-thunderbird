@@ -146,5 +146,9 @@
   },
   "optionHostAccessHint": {
     "message": "DualTran が選択した AI プロバイダーに接続するには、許可が必要です。"
-  }
+  },
+  "btnFeedback": { "message": "問題の報告" },
+  "feedbackIntro": { "message": "バグを見つけましたか？バージョンとシステムを入力済みの状態でGitHub issueを作成するか、メールでお知らせください" },
+  "feedbackOpenIssue": { "message": "GitHub issueを開く" },
+  "feedbackSendEmail": { "message": "メールを送信" }
 }

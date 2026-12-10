@@ -359,4 +359,53 @@
     setTimeout(saveSettings, 0);
   });
 
+  // ── Feedback (FEEDBACK SPEC 1.0.0) ──────────────────────────────────────
+  // The options page is the entry. GitHub opens in the system browser; the
+  // address opens a pre-filled compose window inside Thunderbird. Nothing is
+  // sent until the user clicks (F4).
+  const feedback = globalThis.DualTranFeedback;
+  if (feedback) {
+    // A bare host (the e2e harness) may not expose getManifest; a missing
+    // version must not break the options page.
+    const manifest =
+      api.runtime && typeof api.runtime.getManifest === "function" ? api.runtime.getManifest() : { version: "0.0.0" };
+    const info = () => ({ version: manifest.version, platform: feedback.detectPlatform() });
+
+    const openExternally = async (url) => {
+      try {
+        if (api.windows && typeof api.windows.openDefaultBrowser === "function") {
+          await api.windows.openDefaultBrowser(url);
+          return;
+        }
+      } catch (error) {
+        /* fall through to a content tab */
+      }
+      try {
+        await api.tabs.create({ url });
+      } catch (error) {
+        /* nothing else the page can do */
+      }
+    };
+
+    const issueButton = $("feedbackIssue");
+    if (issueButton) {
+      issueButton.addEventListener("click", () => openExternally(feedback.buildIssueUrl(info())));
+    }
+    const emailButton = $("feedbackEmail");
+    if (emailButton) {
+      emailButton.addEventListener("click", async () => {
+        const current = info();
+        try {
+          await api.compose.beginNew({
+            to: feedback.EMAIL,
+            subject: feedback.buildSubject(current.version),
+            body: feedback.formatDiagnostics(current),
+          });
+        } catch (error) {
+          await openExternally(feedback.buildMailtoUrl(current));
+        }
+      });
+    }
+  }
+
 })();
