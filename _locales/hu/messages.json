@@ -146,5 +146,9 @@
   },
   "optionHostAccessHint": {
     "message": "A DualTrannak engedélyre van szüksége a kiválasztott AI-szolgáltató eléréséhez."
-  }
+  },
+  "btnFeedback": { "message": "Probléma bejelentése" },
+  "feedbackIntro": { "message": "Hibát talált? Nyisson GitHub-issue-t az verzió és rendszer már kitöltve — vagy írjon nekünk e-mailt helyette." },
+  "feedbackOpenIssue": { "message": "GitHub-hiba megnyitása" },
+  "feedbackSendEmail": { "message": "E-mail küldése" }
 }

@@ -146,5 +146,9 @@
   },
   "optionHostAccessHint": {
     "message": "DualTran are nevoie de permisiunea ta pentru a accesa furnizorul AI ales."
-  }
+  },
+  "btnFeedback": { "message": "Raportează o problemă" },
+  "feedbackIntro": { "message": "Ai găsit o eroare? Deschide un tichet pe GitHub cu versiunea și sistemul deja completate — sau trimite-ne un e-mail" },
+  "feedbackOpenIssue": { "message": "Deschideți un tichet pe GitHub" },
+  "feedbackSendEmail": { "message": "Trimiteți un e-mail" }
 }

@@ -146,5 +146,9 @@
   },
   "optionHostAccessHint": {
     "message": "DualTran이 선택한 AI 제공업체에 연결하려면 권한이 필요합니다."
-  }
+  },
+  "btnFeedback": { "message": "문제 보고하기" },
+  "feedbackIntro": { "message": "버그를 발견하셨나요? 버전과 시스템이 미리 입력된 상태로 GitHub 이슈를 열거나 이메일로 문의해 주세요" },
+  "feedbackOpenIssue": { "message": "GitHub 이슈 열기" },
+  "feedbackSendEmail": { "message": "이메일 보내기" }
 }

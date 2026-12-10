@@ -34,7 +34,7 @@ const LANGUAGE_NAMES = JSON.parse(fs.readFileSync(path.join(ROOT, "tests", "fixt
 
 const CONFIG = JSON.parse(fs.readFileSync(path.join(ROOT, "conformance.json"), "utf8"));
 
-const SCRIPT_ORDER = ["catalog.js", "languages.js", "options.js"];
+const SCRIPT_ORDER = ["catalog.js", "languages.js", "feedback.js", "options.js"];
 
 /** The three keys SPEC 2.1 adds to every locale (English source strings). */
 export const SPEC_KEYS = ["providerPlaceholder", "providerRequiredForModel", "providerRequiredError"];
@@ -77,11 +77,28 @@ async function bootOptions({ settings = {}, catalog = MODELS_DEV_SAMPLE } = {}) 
   const store = { dtCatalog: { ts: Date.now(), data: catalogApi.projectCatalog(catalog) } };
   if (Object.keys(settings).length) store.dtSettings = settings;
 
-  const calls = { sent: [] };
+  const calls = { sent: [], opened: [], composed: [] };
   window.browser = {
     i18n: {
       getMessage: (key) => messages[key] ?? "",
       getUILanguage: () => "en",
+    },
+    runtime: {
+      getManifest: () => ({ version: "0.3.24" }),
+      sendMessage: async (message) => {
+        calls.sent.push(message);
+        return undefined;
+      },
+    },
+    windows: {
+      openDefaultBrowser: async (url) => {
+        calls.opened.push(url);
+      },
+    },
+    compose: {
+      beginNew: async (draft) => {
+        calls.composed.push(draft);
+      },
     },
     storage: {
       local: {
@@ -95,12 +112,6 @@ async function bootOptions({ settings = {}, catalog = MODELS_DEV_SAMPLE } = {}) 
         set: async (values) => {
           Object.assign(store, values);
         },
-      },
-    },
-    runtime: {
-      sendMessage: async (message) => {
-        calls.sent.push(message);
-        return undefined;
       },
     },
   };
@@ -828,5 +839,29 @@ describe("options page conformance", () => {
       disabled: true,
       selected: false,
     });
+  });
+});
+
+// FEEDBACK SPEC 1.0.0: the entry lives on this page, so the click is exercised
+// on the real booted options page, not on a hand-written fixture.
+describe("feedback entry on the real options page", () => {
+  it("opens the pre-filled issue in the system browser", async () => {
+    const page = await bootOptions();
+    expect(page.errors).toEqual([]);
+    page.$("feedbackIssue").dispatchEvent(new page.window.MouseEvent("click", { bubbles: true }));
+    await tick();
+    expect(page.calls.opened).toHaveLength(1);
+    expect(page.calls.opened[0]).toMatch(/^https:\/\/github\.com\/seigwen\/dualtran-thunderbird\/issues\/new\?/);
+  });
+
+  it("opens a pre-filled compose draft for the email fallback", async () => {
+    const page = await bootOptions();
+    page.$("feedbackEmail").dispatchEvent(new page.window.MouseEvent("click", { bubbles: true }));
+    await tick();
+    expect(page.calls.composed).toHaveLength(1);
+    const draft = page.calls.composed[0];
+    expect(draft.to).toBe("seigwen@gmail.com");
+    expect(draft.subject).toContain("0.3.24");
+    expect(draft.body).toMatch(/Platform:/);
   });
 });

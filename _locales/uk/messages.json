@@ -146,5 +146,9 @@
   },
   "optionHostAccessHint": {
     "message": "DualTran потребує вашого дозволу для підключення до обраного постачальника ШІ."
-  }
+  },
+  "btnFeedback": { "message": "Повідомити про проблему" },
+  "feedbackIntro": { "message": "Знайшли помилку? Відкрийте issue на GitHub із уже заповненими версією та системою — або напишіть нам на email" },
+  "feedbackOpenIssue": { "message": "Відкрити issue на GitHub" },
+  "feedbackSendEmail": { "message": "Надіслати електронний лист" }
 }

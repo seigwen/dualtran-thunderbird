@@ -146,5 +146,9 @@
   },
   "optionHostAccessHint": {
     "message": "DualTran требуется ваше разрешение для подключения к выбранному поставщику ИИ."
-  }
+  },
+  "btnFeedback": { "message": "Сообщить о проблеме" },
+  "feedbackIntro": { "message": "Нашли ошибку? Создайте issue на GitHub — версия и система уже заполнены — или напишите нам на почту" },
+  "feedbackOpenIssue": { "message": "Открыть задачу на GitHub" },
+  "feedbackSendEmail": { "message": "Отправить письмо" }
 }

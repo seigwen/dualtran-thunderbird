@@ -146,5 +146,9 @@
   },
   "optionHostAccessHint": {
     "message": "DualTran זקוק להרשאה שלך כדי להתחבר לספק ה-AI שבחרת."
-  }
+  },
+  "btnFeedback": { "message": "לדווח על בעיה" },
+  "feedbackIntro": { "message": "מצאתם באג? פתחו issue ב-GitHub כשהגרסה והמערכת שלכם כבר ממולאות — או שלחו לנו אימייל במקום" },
+  "feedbackOpenIssue": { "message": "פתיחת בעיה ב-GitHub" },
+  "feedbackSendEmail": { "message": "שליחת אימייל" }
 }

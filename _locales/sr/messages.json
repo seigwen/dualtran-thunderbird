@@ -146,5 +146,9 @@
   },
   "optionHostAccessHint": {
     "message": "DualTran захтева вашу дозволу за приступ изабраном AI провајдеру."
-  }
+  },
+  "btnFeedback": { "message": "Пријавите проблем" },
+  "feedbackIntro": { "message": "Pronašli ste grešku? Otvorite GitHub issue sa već popunjenom verzijom i sistemom — ili nam pišite imejlom" },
+  "feedbackOpenIssue": { "message": "Otvori GitHub problem" },
+  "feedbackSendEmail": { "message": "Pošalji imejl" }
 }

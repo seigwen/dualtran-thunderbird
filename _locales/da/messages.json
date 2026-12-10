@@ -146,5 +146,9 @@
   },
   "optionHostAccessHint": {
     "message": "DualTran har brug for din tilladelse til at kontakte den AI-udbyder, du har valgt."
-  }
+  },
+  "btnFeedback": { "message": "Rapporter et problem" },
+  "feedbackIntro": { "message": "Fundet en fejl? Opret et GitHub-issue med din version og dit system allerede udfyldt — eller send os en e-mail i stedet." },
+  "feedbackOpenIssue": { "message": "Åbn en GitHub-sag" },
+  "feedbackSendEmail": { "message": "Send en e-mail" }
 }

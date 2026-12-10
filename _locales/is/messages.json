@@ -146,5 +146,9 @@
   },
   "optionHostAccessHint": {
     "message": "DualTran þarf leyfi þitt til að ná sambandi við valinn gervigreindarþjónustuaðila."
-  }
+  },
+  "btnFeedback": { "message": "Tilkynna vandamál" },
+  "feedbackIntro": { "message": "Fannstu villu? Opnaðu GitHub-issue með útgáfunni þinni og kerfinu þegar fyllt út — eða sendu okkur tölvupóst í staðinn." },
+  "feedbackOpenIssue": { "message": "Opna GitHub-mál" },
+  "feedbackSendEmail": { "message": "Senda tölvupóst" }
 }

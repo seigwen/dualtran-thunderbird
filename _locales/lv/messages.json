@@ -146,5 +146,9 @@
   },
   "optionHostAccessHint": {
     "message": "DualTran ir nepieciešama jūsu atļauja, lai savienotos ar izvēlēto AI pakalpojumu sniedzēju."
-  }
+  },
+  "btnFeedback": { "message": "Ziņot par problēmu" },
+  "feedbackIntro": { "message": "Atradāt kļūdu? Atveriet GitHub problēmu ar jau aizpildītu versiju un sistēmu — vai arī rakstiet mums pa e-pastu." },
+  "feedbackOpenIssue": { "message": "Atvērt GitHub problēmu" },
+  "feedbackSendEmail": { "message": "Sūtīt e-pastu" }
 }

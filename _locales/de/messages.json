@@ -146,5 +146,9 @@
   },
   "optionHostAccessHint": {
     "message": "DualTran benötigt deine Erlaubnis, um den gewählten KI-Anbieter zu erreichen."
-  }
+  },
+  "btnFeedback": { "message": "Ein Problem melden" },
+  "feedbackIntro": { "message": "Einen Fehler gefunden? Öffne ein GitHub-Issue mit bereits eingetragener Version und System — oder schreib uns stattdessen eine E-Mail" },
+  "feedbackOpenIssue": { "message": "GitHub-Issue öffnen" },
+  "feedbackSendEmail": { "message": "E-Mail senden" }
 }
