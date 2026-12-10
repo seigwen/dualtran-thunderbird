@@ -365,7 +365,10 @@
   // sent until the user clicks (F4).
   const feedback = globalThis.DualTranFeedback;
   if (feedback) {
-    const manifest = api.runtime.getManifest();
+    // A bare host (the e2e harness) may not expose getManifest; a missing
+    // version must not break the options page.
+    const manifest =
+      api.runtime && typeof api.runtime.getManifest === "function" ? api.runtime.getManifest() : { version: "0.0.0" };
     const info = () => ({ version: manifest.version, platform: feedback.detectPlatform() });
 
     const openExternally = async (url) => {
